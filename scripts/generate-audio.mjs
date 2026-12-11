@@ -1,6 +1,6 @@
 // Génère audio/<id>.mp3 et audio/<id>_slow.mp3 pour chaque item de content/lessons.json.
 // Usage : node scripts/generate-audio.mjs [--only <lessonId>]
-// Moteur par défaut : espeak-ng (voix libre, hors ligne, robotique — v1 provisoire).
+// Voix actuelle : edge-tts fr-FR-DeniseNeural (féminine), générée sur le PC via un script dédié ; espeak-ng reste le repli hors ligne.
 // Pour une meilleure voix : définir TTS_CMD, une commande shell qui lit le texte sur stdin
 // et écrit un WAV sur stdout ; la variable SPEED vaut "normal" ou "slow".
 //   ex. TTS_CMD='piper --model fr_FR-siwis-medium.onnx --output_file -'

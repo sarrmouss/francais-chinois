@@ -1,9 +1,9 @@
 // Service worker : shell en cache à l'installation (un échec de fichier n'annule pas l'installation),
 // audio en cache d'abord puis réseau avec mise en cache à la volée.
 importScripts("src/range.js"); // parseRange
-const VERSION = "fd61f3201f"; // estampillé par `npm run build` : change sw.js à chaque version => le navigateur le met à jour
+const VERSION = "c58be1a0ff"; // estampillé par `npm run build` : change sw.js à chaque version => le navigateur le met à jour
 const PRE = "fcz-pre-";
-const AUDIO = "fcz-audio-v1"; // identique à src/offline.js
+const AUDIO = "fcz-audio-v2"; // identique à src/offline.js
 
 self.addEventListener("install", (event) => {
   event.waitUntil((async () => {
@@ -20,6 +20,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil((async () => {
     const keep = (await (async () => { try { return (await (await fetch("precache.json", { cache: "no-store" })).json()).version; } catch { return null; } })());
     for (const k of await caches.keys()) if (k.startsWith(PRE) && keep && k !== PRE + keep) await caches.delete(k);
+    for (const k of await caches.keys()) if (k.startsWith("fcz-audio-") && k !== AUDIO) await caches.delete(k); // ancienne voix
     await self.clients.claim();
   })());
 });

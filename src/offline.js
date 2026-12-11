@@ -1,5 +1,5 @@
 // Téléchargement de l'audio pour le hors-ligne (même nom de cache que sw.js).
-export const AUDIO_CACHE = "fcz-audio-v1";
+export const AUDIO_CACHE = "fcz-audio-v2";
 
 export async function downloadAudio(urls, onProgress = () => {}) {
   if (!("caches" in globalThis)) throw new Error("unsupported");
