@@ -32,6 +32,10 @@ export function versionOf(root, files) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const root = fileURLToPath(new URL("..", import.meta.url));
   const files = listPrecache(root);
-  writeFileSync(join(root, "precache.json"), JSON.stringify({ version: versionOf(root, files), files }, null, 1));
+  const version = versionOf(root, files);
+  writeFileSync(join(root, "precache.json"), JSON.stringify({ version, files }, null, 1));
+  // Estampille la version dans sw.js : sans ça sw.js reste identique et l'ancien cache est servi pour toujours.
+  const swPath = join(root, "sw.js");
+  writeFileSync(swPath, readFileSync(swPath, "utf8").replace(/const VERSION = "[^"]*";/, `const VERSION = "${version}";`));
   console.log(`precache.json : ${files.length} fichiers`);
 }

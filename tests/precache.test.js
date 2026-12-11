@@ -28,3 +28,9 @@ test("precache.json est à jour (lancer npm run build sinon)", async () => {
   assert.deepEqual(pc.files, files);
   assert.equal(pc.version, versionOf(root, files));
 });
+
+test("sw.js embarque la version du precache (sinon le navigateur ne le met jamais à jour)", async () => {
+  const { readFileSync } = await import("node:fs");
+  const pc = JSON.parse(readFileSync(join(root, "precache.json"), "utf8"));
+  assert.match(readFileSync(join(root, "sw.js"), "utf8"), new RegExp(`const VERSION = "${pc.version}";`));
+});
