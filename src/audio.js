@@ -1,7 +1,7 @@
 import { t } from "./i18n.js";
 // Lecture des sons et enregistrement de la voix de l'élève.
 // ?v= : à incrémenter quand les MP3 changent (contourne les anciens caches du navigateur).
-const AUDIO_V = 2;
+const AUDIO_V = 3;
 export function audioUrl(itemId, speed) {
   return `audio/${itemId}${speed === "slow" ? "_slow" : ""}.mp3?v=${AUDIO_V}`;
 }

@@ -71,7 +71,7 @@
     {
      "id": "p01-5",
      "fr": "E e",
-     "say": "eu",
+     "say": "euh",
      "pinyin": "ē",
      "zh": "字母 E，例如 le"
     },
@@ -99,7 +99,7 @@
     {
      "id": "p01-9",
      "fr": "I i",
-     "say": "i",
+     "say": "hi",
      "pinyin": "yī",
      "zh": "字母 I，例如 midi"
     }
@@ -144,7 +144,7 @@
     {
      "id": "p02-5",
      "fr": "N n",
-     "say": "enne",
+     "say": "ène",
      "pinyin": "ēi-nu",
      "zh": "字母 N，例如 non"
     },
@@ -203,7 +203,7 @@
     {
      "id": "p03-3",
      "fr": "U u",
-     "say": "u",
+     "say": "eu",
      "pinyin": "yǖ",
      "zh": "字母 U，例如 rue"
     },
