@@ -1,0 +1,183 @@
+{
+ "situations": [
+  {
+   "id": "presentation",
+   "zh": "自我介绍",
+   "fr": "Se présenter"
+  },
+  {
+   "id": "chiffres-prix",
+   "zh": "数字和价格",
+   "fr": "Chiffres et prix"
+  },
+  {
+   "id": "deplacements",
+   "zh": "出行",
+   "fr": "Se déplacer"
+  },
+  {
+   "id": "travail-chantier",
+   "zh": "工作与工地",
+   "fr": "Travail et chantier"
+  },
+  {
+   "id": "urgences",
+   "zh": "紧急情况",
+   "fr": "Urgences"
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l01",
+   "situation": "presentation",
+   "order": 1,
+   "titleZh": "问候",
+   "titleFr": "Salutations",
+   "free": true,
+   "items": [
+    {
+     "id": "l01-1",
+     "fr": "Bonjour",
+     "pinyin": "**b**ōng-rū-**h**",
+     "zh": "你好（白天）"
+    },
+    {
+     "id": "l01-2",
+     "fr": "Bonsoir",
+     "pinyin": "**b**ōng-suā-**h**",
+     "zh": "晚上好"
+    },
+    {
+     "id": "l01-3",
+     "fr": "Salut",
+     "pinyin": "sā-lǖ",
+     "zh": "嗨 / 再见（随意）"
+    },
+    {
+     "id": "l01-4",
+     "fr": "Au revoir",
+     "pinyin": "ō-re-**f**uā-**h**",
+     "zh": "再见"
+    },
+    {
+     "id": "l01-5",
+     "fr": "Merci",
+     "pinyin": "māi-**h**-sī",
+     "zh": "谢谢"
+    },
+    {
+     "id": "l01-6",
+     "fr": "De rien",
+     "pinyin": "de-**h**yān",
+     "zh": "不客气"
+    },
+    {
+     "id": "l01-7",
+     "fr": "S'il vous plaît",
+     "pinyin": "sī-**f**ū-bu-lāi",
+     "zh": "请"
+    },
+    {
+     "id": "l01-8",
+     "fr": "Excusez-moi",
+     "pinyin": "āi-ke-sǖ-**s**ēi-muā",
+     "zh": "打扰一下"
+    },
+    {
+     "id": "l01-9",
+     "fr": "Pardon",
+     "pinyin": "bā-**h**-**d**ōng",
+     "zh": "抱歉"
+    },
+    {
+     "id": "l01-10",
+     "fr": "Comment ça va ?",
+     "pinyin": "gō-māng sā **f**ā",
+     "zh": "你好吗？"
+    },
+    {
+     "id": "l01-11",
+     "fr": "Ça va bien, merci",
+     "pinyin": "sā **f**ā **b**yān, māi-**h**-sī",
+     "zh": "我很好，谢谢"
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "situation": "presentation",
+   "order": 2,
+   "titleZh": "自我介绍",
+   "titleFr": "Se présenter",
+   "free": true,
+   "items": [
+    {
+     "id": "l02-1",
+     "fr": "Je m'appelle Li Wei",
+     "pinyin": "re mā-bāi-lu Li Wei",
+     "zh": "我叫李伟"
+    },
+    {
+     "id": "l02-2",
+     "fr": "Comment tu t'appelles ?",
+     "pinyin": "gō-māng dǖ dā-bāi-lu",
+     "zh": "你叫什么名字？"
+    },
+    {
+     "id": "l02-3",
+     "fr": "Comment vous appelez-vous ?",
+     "pinyin": "gō-māng **f**ū-zā-bu-lēi-**f**ū",
+     "zh": "您叫什么名字？"
+    },
+    {
+     "id": "l02-4",
+     "fr": "Je suis chinois",
+     "pinyin": "re sǖi shī-nuā",
+     "zh": "我是中国人（男）"
+    },
+    {
+     "id": "l02-5",
+     "fr": "Je suis chinoise",
+     "pinyin": "re sǖi shī-nuā-**s**",
+     "zh": "我是中国人（女）"
+    },
+    {
+     "id": "l02-6",
+     "fr": "Je suis de Shanghai",
+     "pinyin": "re sǖi de Shànghǎi",
+     "zh": "我来自上海"
+    },
+    {
+     "id": "l02-7",
+     "fr": "J'habite à Dakar",
+     "pinyin": "rā-bī-de ā dā-gā-**h**",
+     "zh": "我住在达喀尔"
+    },
+    {
+     "id": "l02-8",
+     "fr": "Enchanté(e)",
+     "pinyin": "āng-shāng-dēi",
+     "zh": "幸会"
+    },
+    {
+     "id": "l02-9",
+     "fr": "Et toi ?",
+     "pinyin": "ēi duā",
+     "zh": "你呢？"
+    },
+    {
+     "id": "l02-10",
+     "fr": "Oui",
+     "pinyin": "uī",
+     "zh": "是的"
+    },
+    {
+     "id": "l02-11",
+     "fr": "Non",
+     "pinyin": "nōng",
+     "zh": "不是 / 不"
+    }
+   ]
+  }
+ ]
+}
