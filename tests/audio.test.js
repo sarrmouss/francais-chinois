@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import { audioUrl, pickRecorderMime } from "../src/audio.js";
 
 test("audioUrl normal et lent", () => {
-  assert.equal(audioUrl("l01-1", "normal"), "audio/l01-1.mp3");
-  assert.equal(audioUrl("l01-1", "slow"), "audio/l01-1_slow.mp3");
+  assert.equal(audioUrl("l01-1", "normal"), "audio/l01-1.mp3?v=2");
+  assert.equal(audioUrl("l01-1", "slow"), "audio/l01-1_slow.mp3?v=2");
 });
 test("pickRecorderMime : webm seul", () => {
   assert.equal(pickRecorderMime((m) => m.startsWith("audio/webm")), "audio/webm;codecs=opus");
