@@ -178,6 +178,922 @@
      "zh": "不是 / 不"
     }
    ]
+  },
+  {
+   "id": "l03",
+   "situation": "presentation",
+   "order": 3,
+   "titleZh": "动词“是”",
+   "titleFr": "Le verbe être",
+   "free": false,
+   "items": [
+    {
+     "id": "l03-1",
+     "fr": "Je suis",
+     "pinyin": "re sǖi",
+     "zh": "我是"
+    },
+    {
+     "id": "l03-2",
+     "fr": "Tu es",
+     "pinyin": "dǖ āi",
+     "zh": "你是"
+    },
+    {
+     "id": "l03-3",
+     "fr": "Il est",
+     "pinyin": "yī-lu āi",
+     "zh": "他是"
+    },
+    {
+     "id": "l03-4",
+     "fr": "Elle est",
+     "pinyin": "āi-lu āi",
+     "zh": "她是"
+    },
+    {
+     "id": "l03-5",
+     "fr": "Nous sommes",
+     "pinyin": "nū sō-mu",
+     "zh": "我们是"
+    },
+    {
+     "id": "l03-6",
+     "fr": "Vous êtes",
+     "pinyin": "**f**ū **s**āi-de",
+     "zh": "您是 / 你们是"
+    },
+    {
+     "id": "l03-7",
+     "fr": "Ils sont",
+     "pinyin": "yī-lu sōng",
+     "zh": "他们是"
+    },
+    {
+     "id": "l03-8",
+     "fr": "Je ne suis pas chinois",
+     "pinyin": "re ne sǖi bā shī-nuā",
+     "zh": "我不是中国人"
+    },
+    {
+     "id": "l03-9",
+     "fr": "Tu es chinois ?",
+     "pinyin": "dǖ āi shī-nuā",
+     "zh": "你是中国人吗？"
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "situation": "chiffres-prix",
+   "order": 4,
+   "titleZh": "数字0到10",
+   "titleFr": "Nombres de 0 à 10",
+   "free": false,
+   "items": [
+    {
+     "id": "l04-1",
+     "fr": "zéro",
+     "pinyin": "**s**ēi-**h**ō",
+     "zh": "零"
+    },
+    {
+     "id": "l04-2",
+     "fr": "un",
+     "pinyin": "ān",
+     "zh": "一"
+    },
+    {
+     "id": "l04-3",
+     "fr": "deux",
+     "pinyin": "**d**ē",
+     "zh": "二"
+    },
+    {
+     "id": "l04-4",
+     "fr": "trois",
+     "pinyin": "dū-**h**uā",
+     "zh": "三"
+    },
+    {
+     "id": "l04-5",
+     "fr": "quatre",
+     "pinyin": "gā-du-**h**",
+     "zh": "四"
+    },
+    {
+     "id": "l04-6",
+     "fr": "cinq",
+     "pinyin": "sān-gu",
+     "zh": "五"
+    },
+    {
+     "id": "l04-7",
+     "fr": "six",
+     "pinyin": "sī-si",
+     "zh": "六"
+    },
+    {
+     "id": "l04-8",
+     "fr": "sept",
+     "pinyin": "sāi-de",
+     "zh": "七"
+    },
+    {
+     "id": "l04-9",
+     "fr": "huit",
+     "pinyin": "üī-de",
+     "zh": "八"
+    },
+    {
+     "id": "l04-10",
+     "fr": "neuf",
+     "pinyin": "nē-fu",
+     "zh": "九"
+    },
+    {
+     "id": "l04-11",
+     "fr": "dix",
+     "pinyin": "**d**ī-si",
+     "zh": "十"
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "situation": "chiffres-prix",
+   "order": 5,
+   "titleZh": "数字11到100",
+   "titleFr": "Nombres de 11 à 100",
+   "free": false,
+   "items": [
+    {
+     "id": "l05-1",
+     "fr": "onze",
+     "pinyin": "ōng-**s**",
+     "zh": "十一"
+    },
+    {
+     "id": "l05-2",
+     "fr": "douze",
+     "pinyin": "**d**ū-**s**",
+     "zh": "十二"
+    },
+    {
+     "id": "l05-3",
+     "fr": "treize",
+     "pinyin": "du-**h**āi-**s**",
+     "zh": "十三"
+    },
+    {
+     "id": "l05-4",
+     "fr": "quatorze",
+     "pinyin": "gā-dō-**h**-**s**",
+     "zh": "十四"
+    },
+    {
+     "id": "l05-5",
+     "fr": "quinze",
+     "pinyin": "gān-**s**",
+     "zh": "十五"
+    },
+    {
+     "id": "l05-6",
+     "fr": "seize",
+     "pinyin": "sāi-**s**",
+     "zh": "十六"
+    },
+    {
+     "id": "l05-7",
+     "fr": "vingt",
+     "pinyin": "**f**ān",
+     "zh": "二十"
+    },
+    {
+     "id": "l05-8",
+     "fr": "trente",
+     "pinyin": "du-**h**āng-de",
+     "zh": "三十"
+    },
+    {
+     "id": "l05-9",
+     "fr": "quarante",
+     "pinyin": "gā-**h**āng-de",
+     "zh": "四十"
+    },
+    {
+     "id": "l05-10",
+     "fr": "cinquante",
+     "pinyin": "sān-gāng-de",
+     "zh": "五十"
+    },
+    {
+     "id": "l05-11",
+     "fr": "cent",
+     "pinyin": "sāng",
+     "zh": "一百"
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "situation": "chiffres-prix",
+   "order": 6,
+   "titleZh": "价格和时间",
+   "titleFr": "Prix et heures",
+   "free": false,
+   "items": [
+    {
+     "id": "l06-1",
+     "fr": "Combien ça coûte ?",
+     "pinyin": "gōng-**b**yān sā gū-de",
+     "zh": "多少钱？"
+    },
+    {
+     "id": "l06-2",
+     "fr": "C'est trop cher",
+     "pinyin": "sāi du-**h**ō shāi-**h**",
+     "zh": "太贵了"
+    },
+    {
+     "id": "l06-3",
+     "fr": "Moins cher, s'il vous plaît",
+     "pinyin": "muān shāi-**h**, sī-**f**ū-bu-lāi",
+     "zh": "便宜一点，请"
+    },
+    {
+     "id": "l06-4",
+     "fr": "Mille francs",
+     "pinyin": "mī-lu fu-**h**āng",
+     "zh": "一千法郎"
+    },
+    {
+     "id": "l06-5",
+     "fr": "Cinq mille francs",
+     "pinyin": "sān-gu mī-lu fu-**h**āng",
+     "zh": "五千法郎"
+    },
+    {
+     "id": "l06-6",
+     "fr": "Je prends ça",
+     "pinyin": "re bu-**h**āng sā",
+     "zh": "我要这个"
+    },
+    {
+     "id": "l06-7",
+     "fr": "Je n'ai pas de monnaie",
+     "pinyin": "re nāi bā de mō-nāi",
+     "zh": "我没有零钱"
+    },
+    {
+     "id": "l06-8",
+     "fr": "Voilà",
+     "pinyin": "**f**uā-lā",
+     "zh": "给你"
+    },
+    {
+     "id": "l06-9",
+     "fr": "Quelle heure est-il ?",
+     "pinyin": "gāi-lu ē-**h** āi-dī-lu",
+     "zh": "现在几点？"
+    },
+    {
+     "id": "l06-10",
+     "fr": "Il est huit heures",
+     "pinyin": "yī-lu āi üī-de ē-**h**",
+     "zh": "现在八点"
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "situation": "deplacements",
+   "order": 7,
+   "titleZh": "问路",
+   "titleFr": "Demander son chemin",
+   "free": false,
+   "items": [
+    {
+     "id": "l07-1",
+     "fr": "Où est la banque ?",
+     "pinyin": "ū āi lā **b**āng-gu",
+     "zh": "银行在哪里？"
+    },
+    {
+     "id": "l07-2",
+     "fr": "Où est le marché ?",
+     "pinyin": "ū āi le mā-**h**-shēi",
+     "zh": "市场在哪里？"
+    },
+    {
+     "id": "l07-3",
+     "fr": "Où est l'hôpital ?",
+     "pinyin": "ū āi lō-bī-dā-lu",
+     "zh": "医院在哪里？"
+    },
+    {
+     "id": "l07-4",
+     "fr": "Où sont les toilettes ?",
+     "pinyin": "ū sōng lēi duā-lāi-de",
+     "zh": "厕所在哪里？"
+    },
+    {
+     "id": "l07-5",
+     "fr": "À gauche",
+     "pinyin": "ā **g**ō-shu",
+     "zh": "向左"
+    },
+    {
+     "id": "l07-6",
+     "fr": "À droite",
+     "pinyin": "ā **d**u-**h**uā-de",
+     "zh": "向右"
+    },
+    {
+     "id": "l07-7",
+     "fr": "Tout droit",
+     "pinyin": "dū **d**u-**h**uā",
+     "zh": "直走"
+    },
+    {
+     "id": "l07-8",
+     "fr": "C'est loin ?",
+     "pinyin": "sāi luān",
+     "zh": "远吗？"
+    },
+    {
+     "id": "l07-9",
+     "fr": "C'est près",
+     "pinyin": "sāi bu-**h**āi",
+     "zh": "很近"
+    },
+    {
+     "id": "l07-10",
+     "fr": "Ici / Là-bas",
+     "pinyin": "ī-sī / lā-**b**ā",
+     "zh": "这里 / 那边"
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "situation": "deplacements",
+   "order": 8,
+   "titleZh": "出租车",
+   "titleFr": "Taxi",
+   "free": false,
+   "items": [
+    {
+     "id": "l08-1",
+     "fr": "Taxi !",
+     "pinyin": "dā-gā-sī",
+     "zh": "出租车！"
+    },
+    {
+     "id": "l08-2",
+     "fr": "Je vais à Dakar",
+     "pinyin": "re **f**āi ā dā-gā-**h**",
+     "zh": "我去达喀尔"
+    },
+    {
+     "id": "l08-3",
+     "fr": "Arrêtez-vous ici",
+     "pinyin": "ā-**h**āi-dēi **f**ū ī-sī",
+     "zh": "请在这里停车"
+    },
+    {
+     "id": "l08-4",
+     "fr": "Combien pour aller à Dakar ?",
+     "pinyin": "gōng-**b**yān bū-**h** ā-lēi ā dā-gā-**h**",
+     "zh": "去达喀尔多少钱？"
+    },
+    {
+     "id": "l08-5",
+     "fr": "Doucement",
+     "pinyin": "**d**ū-se-māng",
+     "zh": "慢一点"
+    },
+    {
+     "id": "l08-6",
+     "fr": "Plus vite",
+     "pinyin": "bī-lǖ **f**ī-de",
+     "zh": "快一点"
+    },
+    {
+     "id": "l08-7",
+     "fr": "Attendez-moi",
+     "pinyin": "ā-dāng-dēi-muā",
+     "zh": "等我"
+    },
+    {
+     "id": "l08-8",
+     "fr": "Je descends ici",
+     "pinyin": "re **d**ēi-sāng ī-sī",
+     "zh": "我在这里下车"
+    },
+    {
+     "id": "l08-9",
+     "fr": "C'est ici ?",
+     "pinyin": "sāi ī-sī",
+     "zh": "是这里吗？"
+    },
+    {
+     "id": "l08-10",
+     "fr": "Voici mon adresse",
+     "pinyin": "**f**uā-sī mōng ā-**d**u-**h**āi-**s**",
+     "zh": "这是我的地址"
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "situation": "deplacements",
+   "order": 9,
+   "titleZh": "交通和日期",
+   "titleFr": "Transport et jours",
+   "free": false,
+   "items": [
+    {
+     "id": "l09-1",
+     "fr": "Je suis perdu(e)",
+     "pinyin": "re sǖi **b**āi-**h**-**d**ǖ",
+     "zh": "我迷路了"
+    },
+    {
+     "id": "l09-2",
+     "fr": "Aujourd'hui",
+     "pinyin": "ō-rū-**h**-**d**üī",
+     "zh": "今天"
+    },
+    {
+     "id": "l09-3",
+     "fr": "Demain",
+     "pinyin": "de-mān",
+     "zh": "明天"
+    },
+    {
+     "id": "l09-4",
+     "fr": "Maintenant",
+     "pinyin": "mān-de-nāng",
+     "zh": "现在"
+    },
+    {
+     "id": "l09-5",
+     "fr": "Tout de suite",
+     "pinyin": "dū de sǖī-de",
+     "zh": "马上"
+    },
+    {
+     "id": "l09-6",
+     "fr": "Lundi",
+     "pinyin": "lān-**d**ī",
+     "zh": "星期一"
+    },
+    {
+     "id": "l09-7",
+     "fr": "Samedi",
+     "pinyin": "sā-me-**d**ī",
+     "zh": "星期六"
+    },
+    {
+     "id": "l09-8",
+     "fr": "Dimanche",
+     "pinyin": "**d**ī-māng-shu",
+     "zh": "星期日"
+    },
+    {
+     "id": "l09-9",
+     "fr": "À quelle heure ?",
+     "pinyin": "ā gāi-lu ē-**h**",
+     "zh": "几点？"
+    },
+    {
+     "id": "l09-10",
+     "fr": "Un billet, s'il vous plaît",
+     "pinyin": "ān **b**ī-yāi, sī-**f**ū-bu-lāi",
+     "zh": "请给我一张票"
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "situation": "travail-chantier",
+   "order": 10,
+   "titleZh": "工作指令",
+   "titleFr": "Consignes de chantier",
+   "free": false,
+   "items": [
+    {
+     "id": "l10-1",
+     "fr": "Viens ici",
+     "pinyin": "**f**yān ī-sī",
+     "zh": "过来"
+    },
+    {
+     "id": "l10-2",
+     "fr": "Apporte ça",
+     "pinyin": "ā-bō-**h**-de sā",
+     "zh": "把这个拿来"
+    },
+    {
+     "id": "l10-3",
+     "fr": "Prends ça",
+     "pinyin": "bu-**h**āng sā",
+     "zh": "拿这个"
+    },
+    {
+     "id": "l10-4",
+     "fr": "Pose ici",
+     "pinyin": "bō-**s** ī-sī",
+     "zh": "放这里"
+    },
+    {
+     "id": "l10-5",
+     "fr": "Mets là",
+     "pinyin": "māi lā",
+     "zh": "放那里"
+    },
+    {
+     "id": "l10-6",
+     "fr": "Plus",
+     "pinyin": "bī-lǖ",
+     "zh": "多一点"
+    },
+    {
+     "id": "l10-7",
+     "fr": "Moins",
+     "pinyin": "muān",
+     "zh": "少一点"
+    },
+    {
+     "id": "l10-8",
+     "fr": "Attention !",
+     "pinyin": "ā-dāng-sī-ōng",
+     "zh": "小心！"
+    },
+    {
+     "id": "l10-9",
+     "fr": "Stop !",
+     "pinyin": "sī-dō-bu",
+     "zh": "停！"
+    },
+    {
+     "id": "l10-10",
+     "fr": "Vite !",
+     "pinyin": "**f**ī-de",
+     "zh": "快！"
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "situation": "travail-chantier",
+   "order": 11,
+   "titleZh": "工具和材料",
+   "titleFr": "Outils et matériaux",
+   "free": false,
+   "items": [
+    {
+     "id": "l11-1",
+     "fr": "le ciment",
+     "pinyin": "le sī-māng",
+     "zh": "水泥"
+    },
+    {
+     "id": "l11-2",
+     "fr": "le sable",
+     "pinyin": "le sā-bu-lu",
+     "zh": "沙子"
+    },
+    {
+     "id": "l11-3",
+     "fr": "le fer",
+     "pinyin": "le fāi-**h**",
+     "zh": "铁"
+    },
+    {
+     "id": "l11-4",
+     "fr": "le tube",
+     "pinyin": "le dǖ-**b**",
+     "zh": "管子"
+    },
+    {
+     "id": "l11-5",
+     "fr": "la planche",
+     "pinyin": "lā bu-lāng-shu",
+     "zh": "木板"
+    },
+    {
+     "id": "l11-6",
+     "fr": "le marteau",
+     "pinyin": "le mā-**h**-dō",
+     "zh": "锤子"
+    },
+    {
+     "id": "l11-7",
+     "fr": "le clou",
+     "pinyin": "le gu-lū",
+     "zh": "钉子"
+    },
+    {
+     "id": "l11-8",
+     "fr": "l'échelle",
+     "pinyin": "lēi-shāi-lu",
+     "zh": "梯子"
+    },
+    {
+     "id": "l11-9",
+     "fr": "le béton",
+     "pinyin": "le **b**ēi-dōng",
+     "zh": "混凝土"
+    },
+    {
+     "id": "l11-10",
+     "fr": "le casque",
+     "pinyin": "le gā-si-gu",
+     "zh": "安全帽"
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "situation": "travail-chantier",
+   "order": 12,
+   "titleZh": "工作中",
+   "titleFr": "Au travail",
+   "free": false,
+   "items": [
+    {
+     "id": "l12-1",
+     "fr": "Le chef",
+     "pinyin": "le shāi-fu",
+     "zh": "老板 / 负责人"
+    },
+    {
+     "id": "l12-2",
+     "fr": "L'ouvrier",
+     "pinyin": "lū-**f**u-**h**ī-ēi",
+     "zh": "工人"
+    },
+    {
+     "id": "l12-3",
+     "fr": "Travailler",
+     "pinyin": "du-**h**ā-**f**ā-yēi",
+     "zh": "工作"
+    },
+    {
+     "id": "l12-4",
+     "fr": "Terminé",
+     "pinyin": "dāi-**h**-mī-nēi",
+     "zh": "完成了"
+    },
+    {
+     "id": "l12-5",
+     "fr": "Pas terminé",
+     "pinyin": "bā dāi-**h**-mī-nēi",
+     "zh": "还没完成"
+    },
+    {
+     "id": "l12-6",
+     "fr": "C'est cassé",
+     "pinyin": "sāi gā-sēi",
+     "zh": "坏了"
+    },
+    {
+     "id": "l12-7",
+     "fr": "Il manque…",
+     "pinyin": "yī-lu māng-gu",
+     "zh": "缺少……"
+    },
+    {
+     "id": "l12-8",
+     "fr": "Ça ne va pas",
+     "pinyin": "sā ne **f**ā bā",
+     "zh": "不行 / 不对劲"
+    },
+    {
+     "id": "l12-9",
+     "fr": "Pas de problème",
+     "pinyin": "bā de bu-**h**ō-**b**-lāi-mu",
+     "zh": "没问题"
+    },
+    {
+     "id": "l12-10",
+     "fr": "Urgent",
+     "pinyin": "ǖ-**h**-rāng",
+     "zh": "紧急"
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "situation": "urgences",
+   "order": 13,
+   "titleZh": "求助",
+   "titleFr": "Demander de l'aide",
+   "free": false,
+   "items": [
+    {
+     "id": "l13-1",
+     "fr": "Au secours !",
+     "pinyin": "ō se-gū-**h**",
+     "zh": "救命！"
+    },
+    {
+     "id": "l13-2",
+     "fr": "J'ai besoin d'aide",
+     "pinyin": "rēi **b**e-**s**uān **d**āi-**d**",
+     "zh": "我需要帮助"
+    },
+    {
+     "id": "l13-3",
+     "fr": "Pouvez-vous m'aider ?",
+     "pinyin": "bū-**f**ēi-**f**ū māi-**d**ēi",
+     "zh": "您能帮我吗？"
+    },
+    {
+     "id": "l13-4",
+     "fr": "Je suis malade",
+     "pinyin": "re sǖi mā-lā-**d**",
+     "zh": "我生病了"
+    },
+    {
+     "id": "l13-5",
+     "fr": "J'ai mal ici",
+     "pinyin": "rēi mā-lu ī-sī",
+     "zh": "我这里疼"
+    },
+    {
+     "id": "l13-6",
+     "fr": "Je ne comprends pas",
+     "pinyin": "re ne gōng-bu-**h**āng bā",
+     "zh": "我听不懂"
+    },
+    {
+     "id": "l13-7",
+     "fr": "Parlez lentement",
+     "pinyin": "bā-**h**-lēi lāng-de-māng",
+     "zh": "请说慢一点"
+    },
+    {
+     "id": "l13-8",
+     "fr": "Répétez, s'il vous plaît",
+     "pinyin": "**h**ēi-bēi-dēi, sī-**f**ū-bu-lāi",
+     "zh": "请重复一遍"
+    },
+    {
+     "id": "l13-9",
+     "fr": "Je ne parle pas français",
+     "pinyin": "re ne bā-**h**-lu bā fu-**h**āng-sāi",
+     "zh": "我不会说法语"
+    },
+    {
+     "id": "l13-10",
+     "fr": "Parlez-vous chinois ?",
+     "pinyin": "bā-**h**-lēi **f**ū shī-nuā",
+     "zh": "您会说中文吗？"
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "situation": "urgences",
+   "order": 14,
+   "titleZh": "健康和危险",
+   "titleFr": "Santé et danger",
+   "free": false,
+   "items": [
+    {
+     "id": "l14-1",
+     "fr": "Appelez la police",
+     "pinyin": "ā-bu-lēi lā bō-lī-**s**",
+     "zh": "请报警"
+    },
+    {
+     "id": "l14-2",
+     "fr": "Appelez une ambulance",
+     "pinyin": "ā-bu-lēi ǖ-n āng-bǖ-lāng-**s**",
+     "zh": "请叫救护车"
+    },
+    {
+     "id": "l14-3",
+     "fr": "Un accident",
+     "pinyin": "ān-nā-gu-sī-**d**āng",
+     "zh": "事故"
+    },
+    {
+     "id": "l14-4",
+     "fr": "Il y a du feu",
+     "pinyin": "yī-lī yā dǖ fē",
+     "zh": "着火了"
+    },
+    {
+     "id": "l14-5",
+     "fr": "C'est dangereux",
+     "pinyin": "sāi **d**āng-re-**h**ē",
+     "zh": "危险"
+    },
+    {
+     "id": "l14-6",
+     "fr": "Je suis blessé(e)",
+     "pinyin": "re sǖi **b**u-lāi-sēi",
+     "zh": "我受伤了"
+    },
+    {
+     "id": "l14-7",
+     "fr": "Il a de la fièvre",
+     "pinyin": "yī-lā de lā fyāi-**f**-**h**",
+     "zh": "他发烧了"
+    },
+    {
+     "id": "l14-8",
+     "fr": "J'ai mal à la tête",
+     "pinyin": "rēi mā-lā lā dāi-de",
+     "zh": "我头疼"
+    },
+    {
+     "id": "l14-9",
+     "fr": "Un médecin",
+     "pinyin": "ān mēi-de-sān",
+     "zh": "医生"
+    },
+    {
+     "id": "l14-10",
+     "fr": "La pharmacie",
+     "pinyin": "lā fā-**h**-mā-sī",
+     "zh": "药店"
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "situation": "urgences",
+   "order": 15,
+   "titleZh": "重要信息",
+   "titleFr": "Informations urgentes",
+   "free": false,
+   "items": [
+    {
+     "id": "l15-1",
+     "fr": "Mon numéro de téléphone",
+     "pinyin": "mōng nǖ-mēi-**h**ō de dēi-lēi-fō-n",
+     "zh": "我的电话号码"
+    },
+    {
+     "id": "l15-2",
+     "fr": "Je travaille ici",
+     "pinyin": "re du-**h**ā-**f**āi ī-sī",
+     "zh": "我在这里工作"
+    },
+    {
+     "id": "l15-3",
+     "fr": "Mon entreprise",
+     "pinyin": "mōng āng-de-bu-**h**ī-**s**",
+     "zh": "我的公司"
+    },
+    {
+     "id": "l15-4",
+     "fr": "Appelez mon patron",
+     "pinyin": "ā-bu-lēi mōng bā-du-**h**ōng",
+     "zh": "请给我老板打电话"
+    },
+    {
+     "id": "l15-5",
+     "fr": "Ça va mieux",
+     "pinyin": "sā **f**ā myē",
+     "zh": "好一点了"
+    },
+    {
+     "id": "l15-6",
+     "fr": "Merci beaucoup",
+     "pinyin": "māi-**h**-sī **b**ō-gū",
+     "zh": "非常感谢"
+    },
+    {
+     "id": "l15-7",
+     "fr": "Ne bougez pas",
+     "pinyin": "ne **b**ū-rēi bā",
+     "zh": "别动"
+    },
+    {
+     "id": "l15-8",
+     "fr": "Restez calme",
+     "pinyin": "**h**āi-sī-dēi gā-lu-mu",
+     "zh": "请保持冷静"
+    },
+    {
+     "id": "l15-9",
+     "fr": "C'est urgent",
+     "pinyin": "sāi ǖ-**h**-rāng",
+     "zh": "很紧急"
+    },
+    {
+     "id": "l15-10",
+     "fr": "Vite, s'il vous plaît",
+     "pinyin": "**f**ī-de, sī-**f**ū-bu-lāi",
+     "zh": "请快一点"
+    }
+   ]
   }
  ]
 }
