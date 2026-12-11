@@ -51,10 +51,17 @@ self.addEventListener("fetch", (event) => {
     })());
     return;
   }
+  // Appli (HTML/JS/CSS) : réseau d'abord => toujours la dernière version en ligne ; le cache ne sert qu'hors ligne.
   event.respondWith((async () => {
-    const hit = await caches.match(req, { ignoreSearch: true });
-    if (hit) return hit;
-    try { return await fetch(req); }
-    catch { if (req.mode === "navigate") return (await caches.match("index.html")) ?? (await caches.match("./")); throw new Error("offline"); }
+    try {
+      const res = await fetch(req, { cache: "no-cache" });
+      if (res.ok) { const c = await caches.open(PRE + VERSION); c.put(req, res.clone()); }
+      return res;
+    } catch {
+      const hit = await caches.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      if (req.mode === "navigate") return (await caches.match("index.html")) ?? (await caches.match("./"));
+      throw new Error("offline");
+    }
   })());
 });
