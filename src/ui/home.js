@@ -25,6 +25,16 @@ export function render(root, ctx) {
   // Prochaine leçon = première ouverte et non terminée.
   const ordered = [...content.lessons].sort((a, b) => a.order - b.order);
   const next = ordered.find((l) => !progress.done[l.id] && canOpenLesson(l, progress)) ?? ordered[0];
+  const totalWords = content.lessons.reduce((n, l) => n + l.items.length, 0);
+  const cards = Object.values(progress.cards);
+  const learned = cards.length, mastered = cards.filter((c) => c.interval >= 3).length;
+  const pct = Math.round(100 * done / total), R = 44, C = 2 * Math.PI * R;
+  const stat = (n, label, cls = "") => h("div", { class: "stat glass " + cls }, h("b", {}, String(n)), h("span", {}, label));
+  const dashboard = () => h("section", { class: "dash" },
+    h("div", { class: "ring glass" },
+      h("div", { class: "ring-svg", html: `<svg viewBox="0 0 100 100" width="116" height="116"><circle cx="50" cy="50" r="${R}" fill="none" stroke="rgba(79,70,229,.15)" stroke-width="9"/><circle class="ring-fg" cx="50" cy="50" r="${R}" fill="none" stroke="url(#rg)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C}" style="--to:${C * (1 - done / total)}" transform="rotate(-90 50 50)"/><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b7dff"/><stop offset="1" stop-color="#4f46e5"/></linearGradient></defs></svg><div class="ring-num">${pct}%</div>` }),
+      h("div", { class: "ring-text" }, h("b", {}, "学习进度"), h("span", {}, `${done} / ${total} 课`))),
+    stat(learned, `已学单词 / ${totalWords}`), stat(mastered, "已掌握"), stat(due, "待复习", due ? "hot" : ""));
   const svg = (d) => h("span", { class: "ico", html: `<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">${d}</svg>` });
   const mascot = h("div", { class: "mascot", html: `<svg viewBox="0 0 220 200" width="230" height="210" aria-hidden="true">
       <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9a6ff"/><stop offset="1" stop-color="#5b4df0"/></linearGradient></defs>
@@ -47,6 +57,7 @@ export function render(root, ctx) {
       h("div", { class: "pills" },
         h("a", { class: "pill primary", href: `#/lesson/${next.id}` }, "继续"),
         h("a", { class: "pill", href: "#/review" }, due ? `复习 · ${due}` : "复习"))),
+    dashboard(),
     h("div", { id: "lessons" }),
     ...content.situations.map((s) => h("section", { class: "situation" },
       h("h2", {}, s.zh, h("small", {}, " " + s.fr)),
