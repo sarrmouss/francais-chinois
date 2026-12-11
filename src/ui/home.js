@@ -22,11 +22,32 @@ export function render(root, ctx) {
     dl.disabled = false;
   });
   fetch("precache.json", { cache: "no-store" }).then((r) => r.json()).then((j) => { const v = document.getElementById("ver"); if (v) v.textContent = "版本 " + j.version; }).catch(() => {});
+  // Prochaine leçon = première ouverte et non terminée.
+  const ordered = [...content.lessons].sort((a, b) => a.order - b.order);
+  const next = ordered.find((l) => !progress.done[l.id] && canOpenLesson(l, progress)) ?? ordered[0];
+  const svg = (d) => h("span", { class: "ico", html: `<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">${d}</svg>` });
+  const mascot = h("div", { class: "mascot", html: `<svg viewBox="0 0 220 200" width="230" height="210" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9a6ff"/><stop offset="1" stop-color="#5b4df0"/></linearGradient></defs>
+      <path d="M40 40a30 30 0 0 1 30-30h80a30 30 0 0 1 30 30v82a30 30 0 0 1-30 30h-52l-30 30v-30h0a30 30 0 0 1-28-30z" fill="url(#g)"/>
+      <ellipse cx="86" cy="80" rx="9" ry="16" fill="#fff"/><ellipse cx="134" cy="80" rx="9" ry="16" fill="#fff"/>
+      <path d="M96 116q14 12 28 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    </svg>` });
   clear(root).append(...[
-    h("header", { class: "hero" }, h("h1", {}, "法语入门"), h("p", {}, "在非洲工作和生活的第一个月"),
+    h("div", { class: "topbar" },
+      h("span", { class: "circle" }, "🇫🇷"),
+      h("span", { class: "chip" }, "法语入门", h("em", { class: "chip-badge" }, String(done))),
+      h("span", { class: "circle me" }, "中")),
+    h("section", { class: "hero" }, mascot,
+      h("div", { class: "dots" }, h("i", {}), h("i", { class: "on" })),
+      h("div", { class: "kicker" }, done ? "继续学习" : "开始学习"),
+      h("h1", {}, next.titleZh),
+      h("div", { class: "sub" }, next.titleFr),
       h("div", { class: "progress" }, h("div", { class: "progress-fill", style: `width:${Math.round(100 * done / total)}%` })),
-      h("div", { class: "bar-count" }, `已完成 ${done} / ${total} 课`)),
-    due ? h("a", { class: "btn primary block", href: "#/review" }, `复习 · ${due} 个词需要复习`) : null,
+      h("div", { class: "bar-count" }, `已完成 ${done} / ${total} 课`),
+      h("div", { class: "pills" },
+        h("a", { class: "pill primary", href: `#/lesson/${next.id}` }, "继续"),
+        h("a", { class: "pill", href: "#/review" }, due ? `复习 · ${due}` : "复习"))),
+    h("div", { id: "lessons" }),
     ...content.situations.map((s) => h("section", { class: "situation" },
       h("h2", {}, s.zh, h("small", {}, " " + s.fr)),
       ...content.lessons.filter((l) => l.situation === s.id).sort((a, b) => a.order - b.order).map((l) => {
@@ -38,5 +59,9 @@ export function render(root, ctx) {
       }))),
     dl, dlMsg,
     h("footer", { class: "ver", id: "ver" }, "版本 …"),
-    progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, "🔑 输入激活码，解锁全部课程")].filter(Boolean));
+    progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, "🔑 输入激活码，解锁全部课程"),
+    h("nav", { class: "tabbar" },
+      h("a", { class: "tab on", href: "#/", "aria-label": "首页" }, svg('<path d="M12 3 3 10.5V21h6v-6h6v6h6V10.5z"/>')),
+      h("a", { class: "tab", href: "#/", onclick: (e) => { e.preventDefault(); document.querySelector(".situation")?.scrollIntoView({ behavior: "smooth" }); }, "aria-label": "课程" }, svg('<path d="M12 3 1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/>')),
+      h("a", { class: "tab", href: "#/review", "aria-label": "复习" }, svg('<path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/>'), due ? h("em", { class: "tab-badge" }, String(due)) : null))].filter(Boolean));
 }
