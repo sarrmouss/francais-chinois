@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重置</title></head>
+<body style="font-family:sans-serif;text-align:center;padding:48px 16px">
+<p id="m">正在清除旧缓存…</p>
+<script>
+// Remise à zéro : désinscrit les service workers, vide tous les caches, puis retourne à l'accueil.
+(async () => {
+  try {
+    for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+    for (const k of await caches.keys()) await caches.delete(k);
+  } catch (e) {}
+  document.getElementById("m").textContent = "完成！正在打开…";
+  setTimeout(() => { location.replace("./?r=" + Date.now()); }, 800);
+})();
+</script></body></html>
