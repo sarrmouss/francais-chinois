@@ -1,0 +1,26 @@
+{
+ "version": "90bf7d41ee",
+ "files": [
+  "content/lessons.json",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "index.html",
+  "manifest.webmanifest",
+  "src/activation.js",
+  "src/app.js",
+  "src/audio.js",
+  "src/config.js",
+  "src/exercises.js",
+  "src/offline.js",
+  "src/rich.js",
+  "src/srs.js",
+  "src/storage.js",
+  "src/ui/dom.js",
+  "src/ui/home.js",
+  "src/ui/lesson.js",
+  "src/ui/review.js",
+  "src/ui/session.js",
+  "src/ui/unlock.js",
+  "styles.css"
+ ]
+}
