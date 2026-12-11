@@ -21,6 +21,7 @@ export function render(root, ctx) {
     } catch { dlMsg.textContent = "此设备不支持离线下载。"; }
     dl.disabled = false;
   });
+  fetch("precache.json", { cache: "no-store" }).then((r) => r.json()).then((j) => { const v = document.getElementById("ver"); if (v) v.textContent = "版本 " + j.version; }).catch(() => {});
   clear(root).append(...[
     h("header", { class: "hero" }, h("h1", {}, "法语入门"), h("p", {}, "在非洲工作和生活的第一个月 · 已完成 ", `${done}/${total}`)),
     due ? h("a", { class: "btn primary block", href: "#/review" }, `复习 · ${due} 个词需要复习`) : null,
@@ -33,5 +34,6 @@ export function render(root, ctx) {
           h("span", { class: "badge" }, progress.done[l.id] ? "✓" : open ? "" : "🔒"));
       }))),
     dl, dlMsg,
+    h("footer", { class: "ver", id: "ver" }, "版本 …"),
     progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, "🔑 输入激活码，解锁全部课程")].filter(Boolean));
 }

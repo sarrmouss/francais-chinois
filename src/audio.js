@@ -12,11 +12,21 @@ export function pickRecorderMime(isTypeSupported) {
 
 let current = null;
 
+function toast(text, ms) {
+  if (typeof document === "undefined") return;
+  document.getElementById("audio-error")?.remove();
+  const t = document.createElement("div");
+  t.id = "audio-error"; t.className = "toast"; t.textContent = text;
+  document.body.append(t); setTimeout(() => t.remove(), ms);
+}
+
 // À appeler depuis un geste de l'utilisateur (iOS). La promesse peut rejeter : l'appelant l'ignore.
 export function playItem(itemId, speed = "normal") {
   if (current) { current.pause(); current = null; }
   const a = new Audio(audioUrl(itemId, speed));
   current = a;
+  a.addEventListener("playing", () => toast("🔊 正在播放…", 1200));
+  a.addEventListener("error", () => toast(`播放出错（代码 ${a.error?.code ?? "?"}）。请刷新页面后重试。`, 5000));
   return a.play();
 }
 
@@ -49,13 +59,6 @@ export async function createRecorder() {
 
 // Lecture sûre : si le son ne peut pas être joué, affiche un message au lieu d'échouer en silence.
 export function playSafe(itemId, speed = "normal") {
-  const fail = () => {
-    if (typeof document === "undefined") return;
-    const old = document.getElementById("audio-error"); if (old) old.remove();
-    const t = document.createElement("div");
-    t.id = "audio-error"; t.className = "toast";
-    t.textContent = "无法播放声音。请检查手机是否静音、音量是否打开，然后重试。";
-    document.body.append(t); setTimeout(() => t.remove(), 4000);
-  };
+  const fail = () => toast("无法播放声音。请检查音量是否打开、设备是否静音，然后重试。", 4000);
   try { playItem(itemId, speed).catch(fail); } catch { fail(); }
 }

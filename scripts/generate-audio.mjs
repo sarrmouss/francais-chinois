@@ -25,7 +25,7 @@ for (const lesson of content.lessons) {
       if (existsSync(out)) continue;
       const text = speakable(item.fr);
       const tts = process.env.TTS_CMD ?? `espeak-ng -v fr -s ${rate[speed]} -p 45 --stdout`;
-      execSync(`${tts} | ffmpeg -loglevel error -y -i - -ac 1 -b:a 48k "${out}"`, {
+      execSync(`${tts} | ffmpeg -loglevel error -y -i - -af "loudnorm=I=-14:TP=-1:LRA=7" -ac 1 -ar 24000 -b:a 56k "${out}"`, {
         input: text, env: { ...process.env, SPEED: speed }, stdio: ["pipe", "inherit", "inherit"],
       });
       made++;
