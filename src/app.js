@@ -1,3 +1,4 @@
+import { t, setLang, getLang } from "./i18n.js";
 import { ALL_FREE } from "./config.js";
 
 // Point d'entrée : routage et démarrage. Les fonctions pures sont exportées pour les tests ;
@@ -25,7 +26,7 @@ export async function start() {
   try {
     content = await (await fetch("content/lessons.json")).json();
   } catch {
-    root.textContent = "无法加载内容，请检查网络后重试。";
+    root.textContent = t("loading_error");
     return;
   }
   const progress = loadProgress();
@@ -45,6 +46,8 @@ export async function start() {
     window.scrollTo(0, 0);
     screens[route.name](root, ctx, route);
   };
+  ctx.redraw = draw;
+  setLang(getLang()); // applique lang= sur <html>
   addEventListener("hashchange", draw);
   draw();
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {

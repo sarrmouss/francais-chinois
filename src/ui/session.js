@@ -1,3 +1,4 @@
+import { t } from "../i18n.js";
 // Exécute une suite d'exercices et rapporte le résultat par item (réussi du premier coup ou non).
 import { h, rich, clear } from "./dom.js";
 import { playSafe } from "../audio.js";
@@ -15,7 +16,7 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
 
   function finish() { onDone(results); }
   function next() { idx += 1; idx >= exercises.length ? finish() : show(); }
-  function nextBtn() { return h("button", { class: "btn primary", onclick: next }, idx + 1 >= exercises.length ? "完成" : "继续"); }
+  function nextBtn() { return h("button", { class: "btn primary", onclick: next }, idx + 1 >= exercises.length ? t("finish") : t("go")); }
   function mark(id, ok) { if (ok === false) results[id] = false; else if (results[id] === undefined) results[id] = true; }
 
   function show() {
@@ -32,11 +33,11 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
     const item = itemsById.get(ex.itemId);
     const feedback = h("div", { class: "feedback" });
     if (ex.mode === "listen-zh") {
-      body.append(h("div", { class: "prompt" }, "听一听，选择意思"),
-        h("button", { class: "btn big-play", onclick: () => play(item.id, "normal") }, "▶ 播放"),
-        h("button", { class: "btn small", onclick: () => play(item.id, "slow") }, "🐢 慢速"));
+      body.append(h("div", { class: "prompt" }, t("listen_choose")),
+        h("button", { class: "btn big-play", onclick: () => play(item.id, "normal") }, t("play_btn")),
+        h("button", { class: "btn small", onclick: () => play(item.id, "slow") }, t("slow")));
     } else {
-      body.append(h("div", { class: "prompt" }, "选择对应的法语"), h("div", { class: "zh-big" }, item.zh));
+      body.append(h("div", { class: "prompt" }, t("choose_french")), h("div", { class: "zh-big" }, item.zh));
     }
     const list = h("div", { class: "options" });
     ex.options.forEach((opt, i) => {
@@ -46,14 +47,14 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
         if (i === ex.answerIndex) {
           mark(item.id, true);
           b.classList.add("correct");
-          feedback.textContent = "正确！";
+          feedback.textContent = t("correct");
           list.querySelectorAll("button").forEach((x) => (x.disabled = true));
           play(item.id, "normal");
           body.append(nextBtn());
         } else {
           mark(item.id, false);
           b.classList.add("wrong"); b.disabled = true;
-          feedback.textContent = "再试一次";
+          feedback.textContent = t("try_again");
         }
       });
       list.append(b);
@@ -68,7 +69,7 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
     const feedback = h("div", { class: "feedback" });
     const answerEl = h("div", { class: "answer-row" });
     const poolEl = h("div", { class: "token-row" });
-    const checkBtn = h("button", { class: "btn primary", onclick: check }, "检查");
+    const checkBtn = h("button", { class: "btn primary", onclick: check }, t("check"));
     function draw() {
       clear(answerEl); clear(poolEl);
       picked.forEach((t, i) => answerEl.append(h("button", { class: "token", onclick: () => { picked.splice(i, 1); draw(); } }, t.word)));
@@ -76,11 +77,11 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
     }
     function check() {
       if (picked.map((p) => p.word).join(" ") === ex.answer.join(" ")) {
-        mark(item.id, true); feedback.textContent = "正确！"; checkBtn.remove(); play(item.id, "normal"); body.append(nextBtn());
-      } else { mark(item.id, false); feedback.textContent = "再试一次"; picked = []; draw(); }
+        mark(item.id, true); feedback.textContent = t("correct"); checkBtn.remove(); play(item.id, "normal"); body.append(nextBtn());
+      } else { mark(item.id, false); feedback.textContent = t("try_again"); picked = []; draw(); }
     }
-    body.append(h("div", { class: "prompt" }, "把单词排成正确的句子"), h("div", { class: "zh-big" }, item.zh),
-      h("button", { class: "btn small", onclick: () => play(item.id, "normal") }, "▶ 播放"), answerEl, poolEl, checkBtn, feedback);
+    body.append(h("div", { class: "prompt" }, t("order_words")), h("div", { class: "zh-big" }, item.zh),
+      h("button", { class: "btn small", onclick: () => play(item.id, "normal") }, t("play_btn")), answerEl, poolEl, checkBtn, feedback);
     draw();
   }
 
@@ -103,11 +104,11 @@ export function runSession({ root, exercises, itemsById, title, onDone }) {
           const lb = bt.get("l" + it.id); lb.classList.add("correct"); lb.disabled = true; b.classList.add("correct"); b.disabled = true;
           sel = null; matched += 1; feedback.textContent = "";
           if (matched === ex.left.length) body.append(nextBtn());
-        } else { mark(sel.id, false); feedback.textContent = "不对，再试一次"; }
+        } else { mark(sel.id, false); feedback.textContent = t("wrong_try_again"); }
       });
       R.append(b);
     });
-    body.append(h("div", { class: "prompt" }, "连线：法语 ↔ 中文"), h("div", { class: "cols" }, L, R), feedback);
+    body.append(h("div", { class: "prompt" }, t("match")), h("div", { class: "cols" }, L, R), feedback);
   }
 
   if (!exercises.length) return finish();

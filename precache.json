@@ -1,5 +1,5 @@
 {
- "version": "39c0cddddf",
+ "version": "2863c088d6",
  "files": [
   "content/lessons.json",
   "icons/icon-192.png",
@@ -11,6 +11,7 @@
   "src/audio.js",
   "src/config.js",
   "src/exercises.js",
+  "src/i18n.js",
   "src/offline.js",
   "src/range.js",
   "src/rich.js",

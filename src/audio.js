@@ -1,3 +1,4 @@
+import { t } from "./i18n.js";
 // Lecture des sons et enregistrement de la voix de l'élève.
 // ?v= : à incrémenter quand les MP3 changent (contourne les anciens caches du navigateur).
 const AUDIO_V = 2;
@@ -27,8 +28,8 @@ export function playItem(itemId, speed = "normal") {
   if (current) { current.pause(); current = null; }
   const a = new Audio(audioUrl(itemId, speed));
   current = a;
-  a.addEventListener("playing", () => toast("🔊 正在播放…", 1200));
-  a.addEventListener("error", () => toast(`播放出错（代码 ${a.error?.code ?? "?"}）。请刷新页面后重试。`, 5000));
+  a.addEventListener("playing", () => toast(t("playing"), 1200));
+  a.addEventListener("error", () => toast(t("play_error", { c: a.error?.code ?? "?" }), 5000));
   return a.play();
 }
 
@@ -61,6 +62,6 @@ export async function createRecorder() {
 
 // Lecture sûre : si le son ne peut pas être joué, affiche un message au lieu d'échouer en silence.
 export function playSafe(itemId, speed = "normal") {
-  const fail = () => toast("无法播放声音。请检查音量是否打开、设备是否静音，然后重试。", 4000);
+  const fail = () => toast(t("cannot_play"), 4000);
   try { playItem(itemId, speed).catch(fail); } catch { fail(); }
 }
