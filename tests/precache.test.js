@@ -20,3 +20,11 @@ test("la version change quand lessons.json change", () => {
   writeFileSync(join(d, "content/lessons.json"), "b");
   assert.notEqual(versionOf(d, listPrecache(d)), v1);
 });
+
+test("precache.json est à jour (lancer npm run build sinon)", async () => {
+  const { readFileSync } = await import("node:fs");
+  const pc = JSON.parse(readFileSync(join(root, "precache.json"), "utf8"));
+  const files = listPrecache(root);
+  assert.deepEqual(pc.files, files);
+  assert.equal(pc.version, versionOf(root, files));
+});

@@ -25,3 +25,4 @@ h1 { margin:0; font-size:28px; } h2 { font-size:18px; margin:22px 0 8px; } h2 sm
 .token { font:inherit; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; cursor:pointer; }
 .cols { display:grid; grid-template-columns:1fr 1fr; gap:10px; } .col { display:grid; gap:8px; align-content:start; }
 input.code { width:100%; font:inherit; font-size:18px; padding:12px; border:1px solid var(--line); border-radius:12px; margin:12px 0; text-transform:uppercase; letter-spacing:1px; }
+/* x */
