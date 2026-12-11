@@ -1,3 +1,5 @@
+import { ALL_FREE } from "./config.js";
+
 // Point d'entrée : routage et démarrage. Les fonctions pures sont exportées pour les tests ;
 // rien ne touche au DOM à l'import (start() est appelée depuis index.html).
 export function parseRoute(hash) {
@@ -8,8 +10,8 @@ export function parseRoute(hash) {
   return { name: "home" };
 }
 
-export function canOpenLesson(lesson, progress) {
-  return Boolean(lesson.free || progress.unlocked);
+export function canOpenLesson(lesson, progress, allFree = ALL_FREE) {
+  return Boolean(allFree || lesson.free || progress.unlocked);
 }
 
 export async function start() {

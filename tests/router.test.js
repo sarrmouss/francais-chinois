@@ -12,8 +12,13 @@ test("parseRoute", () => {
 });
 test("canOpenLesson", () => {
   const free = { free: true }, paid = { free: false };
-  assert.equal(canOpenLesson(free, { unlocked: false }), true);
-  assert.equal(canOpenLesson(paid, { unlocked: false }), false);
-  assert.equal(canOpenLesson(paid, { unlocked: true }), true);
+  assert.equal(canOpenLesson(free, { unlocked: false }, false), true);
+  assert.equal(canOpenLesson(paid, { unlocked: false }, false), false);
+  assert.equal(canOpenLesson(paid, { unlocked: true }, false), true);
 });
 test("importer app.js ne touche pas au DOM", () => { assert.equal(typeof document, "undefined"); });
+
+test("canOpenLesson : mode tout gratuit ouvre toutes les leçons", () => {
+  assert.equal(canOpenLesson({ free: false }, { unlocked: false }, true), true);
+  assert.equal(canOpenLesson({ free: false }, { unlocked: false }, false), false);
+});

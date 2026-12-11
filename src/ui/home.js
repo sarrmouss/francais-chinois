@@ -3,6 +3,7 @@ import { canOpenLesson } from "../app.js";
 import { dueItems } from "../srs.js";
 import { downloadAudio } from "../offline.js";
 import { audioUrl } from "../audio.js";
+import { ALL_FREE } from "../config.js";
 
 export function render(root, ctx) {
   const { content, progress } = ctx;
@@ -32,5 +33,5 @@ export function render(root, ctx) {
           h("span", { class: "badge" }, progress.done[l.id] ? "✓" : open ? "" : "🔒"));
       }))),
     dl, dlMsg,
-    progress.unlocked ? null : h("a", { class: "btn block", href: "#/unlock" }, "🔑 输入激活码，解锁全部课程")].filter(Boolean));
+    progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, "🔑 输入激活码，解锁全部课程")].filter(Boolean));
 }
