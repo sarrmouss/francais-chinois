@@ -135,3 +135,11 @@ input.code { width:100%; font:inherit; font-size:18px; padding:14px; border:2px 
 .study .btn.big-play::after { content:""; position:absolute; inset:0; border-radius:50%; border:3px solid rgba(79,70,229,.45); animation:ripple 2.4s ease-out infinite; }
 @keyframes ripple { from { transform:scale(1); opacity:.9; } to { transform:scale(1.5); opacity:0; } }
 .study .row .btn.small { background:rgba(255,255,255,.8); }
+
+/* Bouton de lecture v3 : plus petit, dégradé, reflet, icône arrondie */
+.play-row { margin:18px 0 10px; }
+.study .btn.big-play { width:68px; height:68px; background:linear-gradient(145deg,#8d80ff 0%,#5a4cf2 55%,#4237d6 100%); box-shadow:0 8px 18px rgba(79,70,229,.38), inset 0 2px 0 rgba(255,255,255,.45), inset 0 -3px 6px rgba(30,20,120,.25); transition:transform .12s, box-shadow .12s; }
+.study .btn.big-play:hover { transform:scale(1.05); }
+.study .btn.big-play:active { transform:scale(.94); box-shadow:0 3px 8px rgba(79,70,229,.35), inset 0 2px 0 rgba(255,255,255,.35); }
+.study .btn.big-play::before { width:26px; height:26px; border:0; transform:translate(-50%,-50%); background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' stroke='white' stroke-width='3' stroke-linejoin='round' d='M8 5.5v13l11-6.5z'/%3E%3C/svg%3E") center/contain no-repeat; filter:drop-shadow(0 1px 2px rgba(20,10,100,.35)); }
+.study .btn.big-play::after { border-width:2px; border-color:rgba(124,108,255,.55); }
