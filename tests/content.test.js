@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 const content = JSON.parse(readFileSync(new URL("../content/lessons.json", import.meta.url), "utf8"));
-const SITUATIONS = ["presentation", "chiffres-prix", "deplacements", "travail-chantier", "urgences"];
+const SITUATIONS = ["sons", "presentation", "chiffres-prix", "deplacements", "travail-chantier", "urgences"];
 
 test("lessons.json est valide", () => {
   const ids = content.situations.map((s) => s.id);
@@ -30,5 +30,5 @@ test("couverture du contenu", () => {
   }
   for (const s of SITUATIONS) assert.ok((per[s] || 0) >= 3, `${s}: moins de 3 leçons`);
   const total = content.lessons.reduce((a, l) => a + l.items.length, 0);
-  assert.ok(total >= 140 && total <= 170, `total items ${total}`);
+  assert.ok(total >= 140 && total <= 230, `total items ${total}`);
 });

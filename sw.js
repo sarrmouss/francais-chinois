@@ -1,7 +1,7 @@
 // Service worker : shell en cache à l'installation (un échec de fichier n'annule pas l'installation),
 // audio en cache d'abord puis réseau avec mise en cache à la volée.
 importScripts("src/range.js"); // parseRange
-const VERSION = "2863c088d6"; // estampillé par `npm run build` : change sw.js à chaque version => le navigateur le met à jour
+const VERSION = "4139fa3a0e"; // estampillé par `npm run build` : change sw.js à chaque version => le navigateur le met à jour
 const PRE = "fcz-pre-";
 const AUDIO = "fcz-audio-v2"; // identique à src/offline.js
 

@@ -1,6 +1,11 @@
 {
  "situations": [
   {
+   "id": "sons",
+   "zh": "发音",
+   "fr": "Les sons"
+  },
+  {
    "id": "presentation",
    "zh": "自我介绍",
    "fr": "Se présenter"
@@ -28,12 +33,474 @@
  ],
  "lessons": [
   {
+   "id": "p01",
+   "situation": "sons",
+   "order": 1,
+   "titleZh": "字母表 A–I",
+   "titleFr": "L'alphabet A–I",
+   "free": true,
+   "items": [
+    {
+     "id": "p01-1",
+     "fr": "A a",
+     "say": "a",
+     "pinyin": "ā",
+     "zh": "字母 A，例如 bas"
+    },
+    {
+     "id": "p01-2",
+     "fr": "B b",
+     "say": "bé",
+     "pinyin": "**b**ēi",
+     "zh": "字母 B，例如 bon"
+    },
+    {
+     "id": "p01-3",
+     "fr": "C c",
+     "say": "cé",
+     "pinyin": "sēi",
+     "zh": "字母 C，例如 café"
+    },
+    {
+     "id": "p01-4",
+     "fr": "D d",
+     "say": "dé",
+     "pinyin": "**d**ēi",
+     "zh": "字母 D，例如 dans"
+    },
+    {
+     "id": "p01-5",
+     "fr": "E e",
+     "say": "eu",
+     "pinyin": "ē",
+     "zh": "字母 E，例如 le"
+    },
+    {
+     "id": "p01-6",
+     "fr": "F f",
+     "say": "effe",
+     "pinyin": "ē-fu",
+     "zh": "字母 F，例如 fou"
+    },
+    {
+     "id": "p01-7",
+     "fr": "G g",
+     "say": "gé",
+     "pinyin": "rēi",
+     "zh": "字母 G，例如 gare"
+    },
+    {
+     "id": "p01-8",
+     "fr": "H h",
+     "say": "ache",
+     "pinyin": "ā-shu",
+     "zh": "字母 H，例如 hôtel"
+    },
+    {
+     "id": "p01-9",
+     "fr": "I i",
+     "say": "i",
+     "pinyin": "yī",
+     "zh": "字母 I，例如 midi"
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "situation": "sons",
+   "order": 2,
+   "titleZh": "字母表 J–R",
+   "titleFr": "L'alphabet J–R",
+   "free": true,
+   "items": [
+    {
+     "id": "p02-1",
+     "fr": "J j",
+     "say": "ji",
+     "pinyin": "rī",
+     "zh": "字母 J，例如 je"
+    },
+    {
+     "id": "p02-2",
+     "fr": "K k",
+     "say": "ka",
+     "pinyin": "kā",
+     "zh": "字母 K，例如 kilo"
+    },
+    {
+     "id": "p02-3",
+     "fr": "L l",
+     "say": "elle",
+     "pinyin": "ēi-lu",
+     "zh": "字母 L，例如 lait"
+    },
+    {
+     "id": "p02-4",
+     "fr": "M m",
+     "say": "emme",
+     "pinyin": "ēi-mu",
+     "zh": "字母 M，例如 mer"
+    },
+    {
+     "id": "p02-5",
+     "fr": "N n",
+     "say": "enne",
+     "pinyin": "ēi-nu",
+     "zh": "字母 N，例如 non"
+    },
+    {
+     "id": "p02-6",
+     "fr": "O o",
+     "say": "o",
+     "pinyin": "ō",
+     "zh": "字母 O，例如 rose"
+    },
+    {
+     "id": "p02-7",
+     "fr": "P p",
+     "say": "pé",
+     "pinyin": "bēi",
+     "zh": "字母 P，例如 papa"
+    },
+    {
+     "id": "p02-8",
+     "fr": "Q q",
+     "say": "ku",
+     "pinyin": "kǖ",
+     "zh": "字母 Q，例如 quoi"
+    },
+    {
+     "id": "p02-9",
+     "fr": "R r",
+     "say": "erre",
+     "pinyin": "ēi-**h**",
+     "zh": "字母 R，例如 rue"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "situation": "sons",
+   "order": 3,
+   "titleZh": "字母表 S–Z",
+   "titleFr": "L'alphabet S–Z",
+   "free": false,
+   "items": [
+    {
+     "id": "p03-1",
+     "fr": "S s",
+     "say": "esse",
+     "pinyin": "ēi-su",
+     "zh": "字母 S，例如 sac"
+    },
+    {
+     "id": "p03-2",
+     "fr": "T t",
+     "say": "té",
+     "pinyin": "dēi",
+     "zh": "字母 T，例如 tu"
+    },
+    {
+     "id": "p03-3",
+     "fr": "U u",
+     "say": "u",
+     "pinyin": "yǖ",
+     "zh": "字母 U，例如 rue"
+    },
+    {
+     "id": "p03-4",
+     "fr": "V v",
+     "say": "vé",
+     "pinyin": "**f**ēi",
+     "zh": "字母 V，例如 vous"
+    },
+    {
+     "id": "p03-5",
+     "fr": "W w",
+     "say": "double vé",
+     "pinyin": "dū-bu-lu-**f**ēi",
+     "zh": "字母 W，例如 wagon"
+    },
+    {
+     "id": "p03-6",
+     "fr": "X x",
+     "say": "iks",
+     "pinyin": "īk-su",
+     "zh": "字母 X，例如 taxi"
+    },
+    {
+     "id": "p03-7",
+     "fr": "Y y",
+     "say": "i grec",
+     "pinyin": "ī-**h**āi-ke",
+     "zh": "字母 Y，例如 yoga"
+    },
+    {
+     "id": "p03-8",
+     "fr": "Z z",
+     "say": "zède",
+     "pinyin": "**s**āi-de",
+     "zh": "字母 Z，例如 zéro"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "situation": "sons",
+   "order": 4,
+   "titleZh": "元音",
+   "titleFr": "Les voyelles",
+   "free": false,
+   "items": [
+    {
+     "id": "p04-1",
+     "fr": "papa",
+     "pinyin": "bā-bā",
+     "zh": "a 读 /ā/：爸爸"
+    },
+    {
+     "id": "p04-2",
+     "fr": "bébé",
+     "pinyin": "bēi-bēi",
+     "zh": "é 读 /ēi/：婴儿"
+    },
+    {
+     "id": "p04-3",
+     "fr": "père",
+     "pinyin": "bāi-**h**",
+     "zh": "è 读 /āi/：父亲"
+    },
+    {
+     "id": "p04-4",
+     "fr": "midi",
+     "pinyin": "mī-**d**ī",
+     "zh": "i 读 /ī/：中午"
+    },
+    {
+     "id": "p04-5",
+     "fr": "rose",
+     "pinyin": "**h**ō-**s**",
+     "zh": "o 读 /ō/：玫瑰"
+    },
+    {
+     "id": "p04-6",
+     "fr": "nous",
+     "pinyin": "nū",
+     "zh": "ou 读 /ū/：我们"
+    },
+    {
+     "id": "p04-7",
+     "fr": "tu",
+     "pinyin": "dǖ",
+     "zh": "u 读 /ǖ/（嘟起嘴发 i）：你"
+    },
+    {
+     "id": "p04-8",
+     "fr": "feu",
+     "pinyin": "fē",
+     "zh": "eu 读 /ē/（嘴圆）：火"
+    },
+    {
+     "id": "p04-9",
+     "fr": "eau",
+     "pinyin": "ō",
+     "zh": "eau 读 /ō/：水"
+    },
+    {
+     "id": "p04-10",
+     "fr": "moi",
+     "pinyin": "muā",
+     "zh": "oi 读 /uā/：我"
+    },
+    {
+     "id": "p04-11",
+     "fr": "lait",
+     "pinyin": "lāi",
+     "zh": "ai 读 /āi/：牛奶"
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "situation": "sons",
+   "order": 5,
+   "titleZh": "鼻音",
+   "titleFr": "Les voyelles nasales",
+   "free": false,
+   "items": [
+    {
+     "id": "p05-1",
+     "fr": "France",
+     "pinyin": "fu-**h**āng-su",
+     "zh": "an / en 读 /āng/，不闭口：法国"
+    },
+    {
+     "id": "p05-2",
+     "fr": "dans",
+     "pinyin": "**d**āng",
+     "zh": "an 读 /āng/：在……里"
+    },
+    {
+     "id": "p05-3",
+     "fr": "bon",
+     "pinyin": "**b**ōng",
+     "zh": "on 读 /ōng/：好"
+    },
+    {
+     "id": "p05-4",
+     "fr": "nom",
+     "pinyin": "nōng",
+     "zh": "om 读 /ōng/：名字"
+    },
+    {
+     "id": "p05-5",
+     "fr": "vin",
+     "pinyin": "**f**ēng",
+     "zh": "in 读 /ēng/：葡萄酒"
+    },
+    {
+     "id": "p05-6",
+     "fr": "pain",
+     "pinyin": "bēng",
+     "zh": "ain 读 /ēng/：面包"
+    },
+    {
+     "id": "p05-7",
+     "fr": "un",
+     "pinyin": "ēng",
+     "zh": "un 和 in 几乎相同：一"
+    },
+    {
+     "id": "p05-8",
+     "fr": "bon, banc, bain",
+     "pinyin": "**b**ōng, bāng, bēng",
+     "zh": "三个鼻音对比：好 / 长凳 / 面包"
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "situation": "sons",
+   "order": 6,
+   "titleZh": "难发的音",
+   "titleFr": "Les sons difficiles",
+   "free": false,
+   "items": [
+    {
+     "id": "p06-1",
+     "fr": "rouge",
+     "pinyin": "**h**ū-re",
+     "zh": "r 在喉咙后部发音，像漱口：红色"
+    },
+    {
+     "id": "p06-2",
+     "fr": "je",
+     "pinyin": "re",
+     "zh": "j 读 /r/（浊音）：我"
+    },
+    {
+     "id": "p06-3",
+     "fr": "chat",
+     "pinyin": "shā",
+     "zh": "ch 读 /sh/：猫"
+    },
+    {
+     "id": "p06-4",
+     "fr": "montagne",
+     "pinyin": "mōng-dā-nyu",
+     "zh": "gn 读 /ny/：山"
+    },
+    {
+     "id": "p06-5",
+     "fr": "vous",
+     "pinyin": "**f**ū",
+     "zh": "v 读 /f/（浊音，声带振动）：您"
+    },
+    {
+     "id": "p06-6",
+     "fr": "rue",
+     "pinyin": "**h**ǖ",
+     "zh": "u 读 /ǖ/：街道"
+    },
+    {
+     "id": "p06-7",
+     "fr": "tout, tu",
+     "pinyin": "dū, dǖ",
+     "zh": "ou 不同于 u：全部 / 你"
+    },
+    {
+     "id": "p06-8",
+     "fr": "oiseau",
+     "pinyin": "uā-**s**ō",
+     "zh": "oi + eau：鸟"
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "situation": "sons",
+   "order": 7,
+   "titleZh": "不发音的字母与连诵",
+   "titleFr": "Lettres muettes et liaison",
+   "free": false,
+   "items": [
+    {
+     "id": "p07-1",
+     "fr": "petit",
+     "pinyin": "be-dī",
+     "zh": "词尾 t 不发音：小的"
+    },
+    {
+     "id": "p07-2",
+     "fr": "Paris",
+     "pinyin": "bā-**h**ī",
+     "zh": "词尾 s 不发音：巴黎"
+    },
+    {
+     "id": "p07-3",
+     "fr": "grand",
+     "pinyin": "**g**u-**h**āng",
+     "zh": "词尾 d 不发音：大的"
+    },
+    {
+     "id": "p07-4",
+     "fr": "beaucoup",
+     "pinyin": "bō-kū",
+     "zh": "词尾 p 不发音：很多"
+    },
+    {
+     "id": "p07-5",
+     "fr": "chez",
+     "pinyin": "shēi",
+     "zh": "词尾 z 不发音：在……家"
+    },
+    {
+     "id": "p07-6",
+     "fr": "vous êtes",
+     "pinyin": "**f**ū-**s**āi-de",
+     "zh": "连诵：s 读 /z/：您是"
+    },
+    {
+     "id": "p07-7",
+     "fr": "les amis",
+     "pinyin": "lēi-**s**ā-mī",
+     "zh": "连诵：朋友们"
+    },
+    {
+     "id": "p07-8",
+     "fr": "un ami",
+     "pinyin": "ēng-nā-mī",
+     "zh": "连诵：一位朋友"
+    }
+   ]
+  },
+  {
    "id": "l01",
    "situation": "presentation",
-   "order": 1,
+   "order": 8,
    "titleZh": "问候",
    "titleFr": "Salutations",
-   "free": true,
+   "free": false,
    "items": [
     {
      "id": "l01-1",
@@ -106,10 +573,10 @@
   {
    "id": "l02",
    "situation": "presentation",
-   "order": 2,
+   "order": 9,
    "titleZh": "自我介绍",
    "titleFr": "Se présenter",
-   "free": true,
+   "free": false,
    "items": [
     {
      "id": "l02-1",
@@ -182,7 +649,7 @@
   {
    "id": "l03",
    "situation": "presentation",
-   "order": 3,
+   "order": 10,
    "titleZh": "动词“是”",
    "titleFr": "Le verbe être",
    "free": false,
@@ -246,7 +713,7 @@
   {
    "id": "l04",
    "situation": "chiffres-prix",
-   "order": 4,
+   "order": 11,
    "titleZh": "数字0到10",
    "titleFr": "Nombres de 0 à 10",
    "free": false,
@@ -322,7 +789,7 @@
   {
    "id": "l05",
    "situation": "chiffres-prix",
-   "order": 5,
+   "order": 12,
    "titleZh": "数字11到100",
    "titleFr": "Nombres de 11 à 100",
    "free": false,
@@ -398,7 +865,7 @@
   {
    "id": "l06",
    "situation": "chiffres-prix",
-   "order": 6,
+   "order": 13,
    "titleZh": "价格和时间",
    "titleFr": "Prix et heures",
    "free": false,
@@ -468,7 +935,7 @@
   {
    "id": "l07",
    "situation": "deplacements",
-   "order": 7,
+   "order": 14,
    "titleZh": "问路",
    "titleFr": "Demander son chemin",
    "free": false,
@@ -538,7 +1005,7 @@
   {
    "id": "l08",
    "situation": "deplacements",
-   "order": 8,
+   "order": 15,
    "titleZh": "出租车",
    "titleFr": "Taxi",
    "free": false,
@@ -608,7 +1075,7 @@
   {
    "id": "l09",
    "situation": "deplacements",
-   "order": 9,
+   "order": 16,
    "titleZh": "交通和日期",
    "titleFr": "Transport et jours",
    "free": false,
@@ -678,7 +1145,7 @@
   {
    "id": "l10",
    "situation": "travail-chantier",
-   "order": 10,
+   "order": 17,
    "titleZh": "工作指令",
    "titleFr": "Consignes de chantier",
    "free": false,
@@ -748,7 +1215,7 @@
   {
    "id": "l11",
    "situation": "travail-chantier",
-   "order": 11,
+   "order": 18,
    "titleZh": "工具和材料",
    "titleFr": "Outils et matériaux",
    "free": false,
@@ -818,7 +1285,7 @@
   {
    "id": "l12",
    "situation": "travail-chantier",
-   "order": 12,
+   "order": 19,
    "titleZh": "工作中",
    "titleFr": "Au travail",
    "free": false,
@@ -888,7 +1355,7 @@
   {
    "id": "l13",
    "situation": "urgences",
-   "order": 13,
+   "order": 20,
    "titleZh": "求助",
    "titleFr": "Demander de l'aide",
    "free": false,
@@ -958,7 +1425,7 @@
   {
    "id": "l14",
    "situation": "urgences",
-   "order": 14,
+   "order": 21,
    "titleZh": "健康和危险",
    "titleFr": "Santé et danger",
    "free": false,
@@ -1028,7 +1495,7 @@
   {
    "id": "l15",
    "situation": "urgences",
-   "order": 15,
+   "order": 22,
    "titleZh": "重要信息",
    "titleFr": "Informations urgentes",
    "free": false,
