@@ -1,10 +1,10 @@
 import { h, rich, clear } from "./dom.js";
-import { playItem, createRecorder } from "../audio.js";
+import { playSafe, createRecorder } from "../audio.js";
 import { buildSession, seededRng } from "../exercises.js";
 import { review as srsReview } from "../srs.js";
 import { runSession } from "./session.js";
 
-const play = (id, speed) => { try { playItem(id, speed).catch(() => {}); } catch { /* son indisponible */ } };
+const play = playSafe;
 
 export function render(root, ctx, route) {
   const lesson = ctx.content.lessons.find((l) => l.id === route.id);

@@ -1,8 +1,8 @@
 // Exécute une suite d'exercices et rapporte le résultat par item (réussi du premier coup ou non).
 import { h, rich, clear } from "./dom.js";
-import { playItem } from "../audio.js";
+import { playSafe } from "../audio.js";
 
-const play = (id, speed) => { try { playItem(id, speed).catch(() => {}); } catch { /* son indisponible */ } };
+const play = playSafe;
 
 export function runSession({ root, exercises, itemsById, title, onDone }) {
   const results = {};
