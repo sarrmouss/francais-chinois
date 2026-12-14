@@ -43,6 +43,16 @@ export function render(root, ctx) {
       <ellipse cx="86" cy="80" rx="9" ry="16" fill="#fff"/><ellipse cx="134" cy="80" rx="9" ry="16" fill="#fff"/>
       <path d="M96 116q14 12 28 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
     </svg>` });
+  // Chapitre « Lire » : 4 sections, juste après les sons.
+  const readSection = () => h("section", { class: "situation" },
+    h("h2", {}, pick("读法语", "Lire le français"), h("small", {}, " " + pick("Lire", "读法语"))),
+    ...content.reading.sections.map((r, k) => {
+      const open = canOpenLesson(r, progress), isDone = Boolean(progress.read?.[r.id]);
+      return h("a", { class: "lesson" + (open ? "" : " locked") + (isDone ? " done" : ""), href: open ? `#/read/${r.id}` : "#/unlock" },
+        h("span", { class: "num" }, isDone ? "✓" : String(k + 1)),
+        h("span", { class: "name" }, h("b", {}, pick(r.zh, r.fr)), h("small", {}, pick(r.fr, r.zh))),
+        h("span", { class: "badge" }, open ? "" : "🔒"));
+    }));
   clear(root).append(...[
     h("div", { class: "topbar" },
       h("button", { class: "circle flag", "aria-label": t("switch_lang"), onclick: () => { setLang(getLang() === "zh" ? "fr" : "zh"); ctx.redraw(); } }, getLang() === "zh" ? "🇨🇳" : "🇫🇷"),
@@ -60,7 +70,7 @@ export function render(root, ctx) {
         h("a", { class: "pill", href: "#/review" }, due ? t("review_n", { n: due }) : t("review")))),
     dashboard(),
     h("div", { id: "lessons" }),
-    ...content.situations.map((s) => h("section", { class: "situation" },
+    ...content.situations.flatMap((s) => [h("section", { class: "situation" },
       h("h2", {}, pick(s.zh, s.fr), h("small", {}, " " + pick(s.fr, s.zh))),
       ...content.lessons.filter((l) => l.situation === s.id).sort((a, b) => a.order - b.order).map((l) => {
         const open = canOpenLesson(l, progress);
@@ -68,7 +78,7 @@ export function render(root, ctx) {
           h("span", { class: "num" }, progress.done[l.id] ? "✓" : String(l.order)),
           h("span", { class: "name" }, h("b", {}, pick(l.titleZh, l.titleFr)), h("small", {}, pick(l.titleFr, l.titleZh))),
           h("span", { class: "badge" }, open ? "" : "🔒"));
-      }))),
+      })), ...(s.id === "sons" ? [readSection()] : [])]),
     dl, dlMsg,
     h("footer", { class: "ver", id: "ver" }, t("version", { v: "…" })),
     progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, t("unlock_link")),

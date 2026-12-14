@@ -1,0 +1,1068 @@
+{
+ "sections": [
+  {
+   "id": "r01",
+   "zh": "认字母：一样还是不一样",
+   "fr": "Les lettres : pareil ou différent",
+   "free": true
+  },
+  {
+   "id": "r02",
+   "zh": "拼读表：辅音 + 元音",
+   "fr": "Le tableau des syllabes",
+   "free": false
+  },
+  {
+   "id": "r03",
+   "zh": "一眼认出 20 个词",
+   "fr": "Reconnaître 20 mots d'un coup d'œil",
+   "free": false
+  },
+  {
+   "id": "r04",
+   "zh": "真实文本：招牌和短信",
+   "fr": "Textes du quotidien : panneaux et messages",
+   "free": false
+  }
+ ],
+ "letters": [
+  {
+   "id": "rl-a",
+   "letter": "a",
+   "same": true,
+   "nameId": "p01-1",
+   "fr": "papa",
+   "pinyin": "bā-bā",
+   "zh": "爸爸",
+   "noteZh": "和拼音 a 一样。",
+   "noteFr": "Comme le a du pinyin."
+  },
+  {
+   "id": "rl-b",
+   "letter": "b",
+   "same": false,
+   "nameId": "p01-2",
+   "fr": "bébé",
+   "pinyin": "**b**ēi-**b**ēi",
+   "zh": "婴儿",
+   "noteZh": "声带要振动。拼音 b 听起来像法语 p。",
+   "noteFr": "La gorge vibre. Le b du pinyin sonne comme un p français."
+  },
+  {
+   "id": "rl-c",
+   "letter": "c",
+   "same": false,
+   "nameId": "p01-3",
+   "fr": "café",
+   "pinyin": "gā-fēi",
+   "zh": "咖啡",
+   "noteZh": "在 a / o / u 前读 k（像拼音 g）；在 e / i 前读 s。",
+   "noteFr": "Devant a / o / u : k (comme le g du pinyin). Devant e / i : s."
+  },
+  {
+   "id": "rl-d",
+   "letter": "d",
+   "same": false,
+   "nameId": "p01-4",
+   "fr": "dame",
+   "pinyin": "**d**ā-me",
+   "zh": "女士",
+   "noteZh": "声带要振动。拼音 d 听起来像法语 t。",
+   "noteFr": "La gorge vibre. Le d du pinyin sonne comme un t français."
+  },
+  {
+   "id": "rl-e",
+   "letter": "e",
+   "same": false,
+   "nameId": "p01-5",
+   "fr": "le",
+   "pinyin": "le",
+   "zh": "（冠词）le",
+   "noteZh": "嘴唇圆一点的短促“呃”，不是拼音的 e。",
+   "noteFr": "Un « eu » bref, lèvres arrondies. Pas le e du pinyin."
+  },
+  {
+   "id": "rl-f",
+   "letter": "f",
+   "same": true,
+   "nameId": "p01-6",
+   "fr": "fou",
+   "pinyin": "fū",
+   "zh": "疯的",
+   "noteZh": "和拼音 f 一样。",
+   "noteFr": "Comme le f du pinyin."
+  },
+  {
+   "id": "rl-g",
+   "letter": "g",
+   "same": false,
+   "nameId": "p01-7",
+   "fr": "gare",
+   "pinyin": "**g**ā-**h**",
+   "zh": "车站",
+   "noteZh": "声带要振动。拼音 g 听起来像法语 k。",
+   "noteFr": "La gorge vibre. Le g du pinyin sonne comme un k français."
+  },
+  {
+   "id": "rl-h",
+   "letter": "h",
+   "same": false,
+   "nameId": "p01-8",
+   "fr": "hôtel",
+   "pinyin": "ō-dāi-lu",
+   "zh": "酒店",
+   "noteZh": "h 不发音！",
+   "noteFr": "Le h est muet !"
+  },
+  {
+   "id": "rl-i",
+   "letter": "i",
+   "same": true,
+   "nameId": "p01-9",
+   "fr": "midi",
+   "pinyin": "mī-**d**ī",
+   "zh": "中午",
+   "noteZh": "和拼音 i 一样。",
+   "noteFr": "Comme le i du pinyin."
+  },
+  {
+   "id": "rl-j",
+   "letter": "j",
+   "same": false,
+   "nameId": "p02-1",
+   "fr": "jour",
+   "pinyin": "rū-**h**",
+   "zh": "白天",
+   "noteZh": "读 r（像拼音 r），不是拼音 j。",
+   "noteFr": "Se lit comme le r du pinyin, pas comme le j."
+  },
+  {
+   "id": "rl-l",
+   "letter": "l",
+   "same": true,
+   "nameId": "p02-3",
+   "fr": "lait",
+   "pinyin": "lāi",
+   "zh": "牛奶",
+   "noteZh": "和拼音 l 一样。",
+   "noteFr": "Comme le l du pinyin."
+  },
+  {
+   "id": "rl-m",
+   "letter": "m",
+   "same": true,
+   "nameId": "p02-4",
+   "fr": "moi",
+   "pinyin": "muā",
+   "zh": "我",
+   "noteZh": "和拼音 m 一样。",
+   "noteFr": "Comme le m du pinyin."
+  },
+  {
+   "id": "rl-n",
+   "letter": "n",
+   "same": true,
+   "nameId": "p02-5",
+   "fr": "nom",
+   "pinyin": "nōng",
+   "zh": "名字",
+   "noteZh": "和拼音 n 一样。",
+   "noteFr": "Comme le n du pinyin."
+  },
+  {
+   "id": "rl-o",
+   "letter": "o",
+   "same": true,
+   "nameId": "p02-6",
+   "fr": "moto",
+   "pinyin": "mō-dō",
+   "zh": "摩托车",
+   "noteZh": "和拼音 o 一样，嘴要圆。",
+   "noteFr": "Comme le o du pinyin, bouche bien ronde."
+  },
+  {
+   "id": "rl-p",
+   "letter": "p",
+   "same": false,
+   "nameId": "p02-7",
+   "fr": "pain",
+   "pinyin": "bēng",
+   "zh": "面包",
+   "noteZh": "不送气，听起来像拼音 b。",
+   "noteFr": "Sans souffle : proche du b du pinyin."
+  },
+  {
+   "id": "rl-q",
+   "letter": "q",
+   "same": false,
+   "nameId": "p02-8",
+   "fr": "qui",
+   "pinyin": "gī",
+   "zh": "谁",
+   "noteZh": "qu 读 k（像拼音 g），不是拼音 q。",
+   "noteFr": "qu se lit k (comme le g du pinyin), pas comme le q."
+  },
+  {
+   "id": "rl-r",
+   "letter": "r",
+   "same": false,
+   "nameId": "p02-9",
+   "fr": "rue",
+   "pinyin": "**h**ǖ",
+   "zh": "街道",
+   "noteZh": "在喉咙后部发音，像拼音 h。",
+   "noteFr": "Au fond de la gorge, proche du h du pinyin."
+  },
+  {
+   "id": "rl-s",
+   "letter": "s",
+   "same": true,
+   "nameId": "p03-1",
+   "fr": "salut",
+   "pinyin": "sā-lǖ",
+   "zh": "嗨",
+   "noteZh": "词首和拼音 s 一样；两个元音之间读 z。",
+   "noteFr": "Comme le s du pinyin ; entre deux voyelles il se lit z."
+  },
+  {
+   "id": "rl-t",
+   "letter": "t",
+   "same": false,
+   "nameId": "p03-2",
+   "fr": "table",
+   "pinyin": "dā-**b**u-lu",
+   "zh": "桌子",
+   "noteZh": "不送气，听起来像拼音 d。",
+   "noteFr": "Sans souffle : proche du d du pinyin."
+  },
+  {
+   "id": "rl-u",
+   "letter": "u",
+   "same": false,
+   "nameId": "p03-3",
+   "fr": "tu",
+   "pinyin": "dǖ",
+   "zh": "你",
+   "noteZh": "读 ü：嘴唇嘟圆，发 i 的音。",
+   "noteFr": "Se lit ü : bouche en cœur, dis i."
+  },
+  {
+   "id": "rl-v",
+   "letter": "v",
+   "same": false,
+   "nameId": "p03-4",
+   "fr": "vous",
+   "pinyin": "**f**ū",
+   "zh": "您",
+   "noteZh": "上齿咬下唇，声带振动（像带声的 f）。",
+   "noteFr": "Dents sur la lèvre, la gorge vibre (un f voisé)."
+  },
+  {
+   "id": "rl-x",
+   "letter": "x",
+   "same": false,
+   "nameId": "p03-6",
+   "fr": "taxi",
+   "pinyin": "dāg-sī",
+   "zh": "出租车",
+   "noteZh": "读 ks，不是拼音 x。",
+   "noteFr": "Se lit ks, pas comme le x du pinyin."
+  },
+  {
+   "id": "rl-z",
+   "letter": "z",
+   "same": false,
+   "nameId": "p03-8",
+   "fr": "zéro",
+   "pinyin": "**s**ēi-**h**ō",
+   "zh": "零",
+   "noteZh": "像蜜蜂嗡嗡声，不是拼音 z。",
+   "noteFr": "Un bourdonnement d'abeille, pas le z du pinyin."
+  }
+ ],
+ "grid": {
+  "consonants": [
+   "p",
+   "b",
+   "t",
+   "d",
+   "m",
+   "n",
+   "l",
+   "f"
+  ],
+  "vowels": [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "cells": [
+   {
+    "id": "rg-pa",
+    "c": "p",
+    "v": "a",
+    "fr": "pa",
+    "pinyin": "bā"
+   },
+   {
+    "id": "rg-pe",
+    "c": "p",
+    "v": "e",
+    "fr": "pe",
+    "pinyin": "be"
+   },
+   {
+    "id": "rg-pi",
+    "c": "p",
+    "v": "i",
+    "fr": "pi",
+    "pinyin": "bī"
+   },
+   {
+    "id": "rg-po",
+    "c": "p",
+    "v": "o",
+    "fr": "po",
+    "pinyin": "bō"
+   },
+   {
+    "id": "rg-pu",
+    "c": "p",
+    "v": "u",
+    "fr": "pu",
+    "pinyin": "bǖ"
+   },
+   {
+    "id": "rg-ba",
+    "c": "b",
+    "v": "a",
+    "fr": "ba",
+    "pinyin": "**b**ā"
+   },
+   {
+    "id": "rg-be",
+    "c": "b",
+    "v": "e",
+    "fr": "be",
+    "pinyin": "**b**e"
+   },
+   {
+    "id": "rg-bi",
+    "c": "b",
+    "v": "i",
+    "fr": "bi",
+    "pinyin": "**b**ī"
+   },
+   {
+    "id": "rg-bo",
+    "c": "b",
+    "v": "o",
+    "fr": "bo",
+    "pinyin": "**b**ō"
+   },
+   {
+    "id": "rg-bu",
+    "c": "b",
+    "v": "u",
+    "fr": "bu",
+    "pinyin": "**b**ǖ"
+   },
+   {
+    "id": "rg-ta",
+    "c": "t",
+    "v": "a",
+    "fr": "ta",
+    "pinyin": "dā"
+   },
+   {
+    "id": "rg-te",
+    "c": "t",
+    "v": "e",
+    "fr": "te",
+    "pinyin": "de"
+   },
+   {
+    "id": "rg-ti",
+    "c": "t",
+    "v": "i",
+    "fr": "ti",
+    "pinyin": "dī"
+   },
+   {
+    "id": "rg-to",
+    "c": "t",
+    "v": "o",
+    "fr": "to",
+    "pinyin": "dō"
+   },
+   {
+    "id": "rg-tu",
+    "c": "t",
+    "v": "u",
+    "fr": "tu",
+    "pinyin": "dǖ"
+   },
+   {
+    "id": "rg-da",
+    "c": "d",
+    "v": "a",
+    "fr": "da",
+    "pinyin": "**d**ā"
+   },
+   {
+    "id": "rg-de",
+    "c": "d",
+    "v": "e",
+    "fr": "de",
+    "pinyin": "**d**e"
+   },
+   {
+    "id": "rg-di",
+    "c": "d",
+    "v": "i",
+    "fr": "di",
+    "pinyin": "**d**ī"
+   },
+   {
+    "id": "rg-do",
+    "c": "d",
+    "v": "o",
+    "fr": "do",
+    "pinyin": "**d**ō"
+   },
+   {
+    "id": "rg-du",
+    "c": "d",
+    "v": "u",
+    "fr": "du",
+    "pinyin": "**d**ǖ"
+   },
+   {
+    "id": "rg-ma",
+    "c": "m",
+    "v": "a",
+    "fr": "ma",
+    "pinyin": "mā"
+   },
+   {
+    "id": "rg-me",
+    "c": "m",
+    "v": "e",
+    "fr": "me",
+    "pinyin": "me"
+   },
+   {
+    "id": "rg-mi",
+    "c": "m",
+    "v": "i",
+    "fr": "mi",
+    "pinyin": "mī"
+   },
+   {
+    "id": "rg-mo",
+    "c": "m",
+    "v": "o",
+    "fr": "mo",
+    "pinyin": "mō"
+   },
+   {
+    "id": "rg-mu",
+    "c": "m",
+    "v": "u",
+    "fr": "mu",
+    "pinyin": "mǖ"
+   },
+   {
+    "id": "rg-na",
+    "c": "n",
+    "v": "a",
+    "fr": "na",
+    "pinyin": "nā"
+   },
+   {
+    "id": "rg-ne",
+    "c": "n",
+    "v": "e",
+    "fr": "ne",
+    "pinyin": "ne"
+   },
+   {
+    "id": "rg-ni",
+    "c": "n",
+    "v": "i",
+    "fr": "ni",
+    "pinyin": "nī"
+   },
+   {
+    "id": "rg-no",
+    "c": "n",
+    "v": "o",
+    "fr": "no",
+    "pinyin": "nō"
+   },
+   {
+    "id": "rg-nu",
+    "c": "n",
+    "v": "u",
+    "fr": "nu",
+    "pinyin": "nǖ"
+   },
+   {
+    "id": "rg-la",
+    "c": "l",
+    "v": "a",
+    "fr": "la",
+    "pinyin": "lā"
+   },
+   {
+    "id": "rg-le",
+    "c": "l",
+    "v": "e",
+    "fr": "le",
+    "pinyin": "le"
+   },
+   {
+    "id": "rg-li",
+    "c": "l",
+    "v": "i",
+    "fr": "li",
+    "pinyin": "lī"
+   },
+   {
+    "id": "rg-lo",
+    "c": "l",
+    "v": "o",
+    "fr": "lo",
+    "pinyin": "lō"
+   },
+   {
+    "id": "rg-lu",
+    "c": "l",
+    "v": "u",
+    "fr": "lu",
+    "pinyin": "lǖ"
+   },
+   {
+    "id": "rg-fa",
+    "c": "f",
+    "v": "a",
+    "fr": "fa",
+    "pinyin": "fā"
+   },
+   {
+    "id": "rg-fe",
+    "c": "f",
+    "v": "e",
+    "fr": "fe",
+    "pinyin": "fe"
+   },
+   {
+    "id": "rg-fi",
+    "c": "f",
+    "v": "i",
+    "fr": "fi",
+    "pinyin": "fī"
+   },
+   {
+    "id": "rg-fo",
+    "c": "f",
+    "v": "o",
+    "fr": "fo",
+    "pinyin": "fō"
+   },
+   {
+    "id": "rg-fu",
+    "c": "f",
+    "v": "u",
+    "fr": "fu",
+    "pinyin": "fǖ"
+   }
+  ],
+  "hints": [
+   {
+    "zh": "p 听起来像拼音 b，b 要带声（声带振动）。",
+    "fr": "p sonne comme le b du pinyin ; b est voisé (la gorge vibre)."
+   },
+   {
+    "zh": "t 听起来像拼音 d，d 要带声。",
+    "fr": "t sonne comme le d du pinyin ; d est voisé."
+   },
+   {
+    "zh": "u 读 ü（嘟嘴发 i）。e 是短促圆唇的“呃”。",
+    "fr": "u se lit ü (bouche en cœur). e est un « eu » bref."
+   }
+  ]
+ },
+ "words": [
+  {
+   "id": "rw-01",
+   "fr": "SORTIE",
+   "syl": [
+    "SOR",
+    "TIE"
+   ],
+   "py": [
+    "sō-**h**",
+    "dī"
+   ],
+   "pinyin": "sō-**h**-dī",
+   "zh": "出口"
+  },
+  {
+   "id": "rw-02",
+   "fr": "ENTRÉE",
+   "syl": [
+    "EN",
+    "TRÉE"
+   ],
+   "py": [
+    "āng",
+    "du-**h**ēi"
+   ],
+   "pinyin": "āng-du-**h**ēi",
+   "zh": "入口"
+  },
+  {
+   "id": "rw-03",
+   "fr": "PHARMACIE",
+   "syl": [
+    "PHAR",
+    "MA",
+    "CIE"
+   ],
+   "py": [
+    "fā-**h**",
+    "mā",
+    "sī"
+   ],
+   "pinyin": "fā-**h**-mā-sī",
+   "zh": "药店"
+  },
+  {
+   "id": "rw-04",
+   "fr": "PRIX",
+   "syl": [
+    "PRIX"
+   ],
+   "py": [
+    "bu-**h**ī"
+   ],
+   "pinyin": "bu-**h**ī",
+   "zh": "价格"
+  },
+  {
+   "id": "rw-05",
+   "fr": "DANGER",
+   "syl": [
+    "DAN",
+    "GER"
+   ],
+   "py": [
+    "**d**āng",
+    "rēi"
+   ],
+   "pinyin": "**d**āng-rēi",
+   "zh": "危险"
+  },
+  {
+   "id": "rw-06",
+   "fr": "ATTENTION",
+   "syl": [
+    "AT",
+    "TEN",
+    "TION"
+   ],
+   "py": [
+    "ā",
+    "dāng",
+    "syōng"
+   ],
+   "pinyin": "ā-dāng-syōng",
+   "zh": "注意 / 小心"
+  },
+  {
+   "id": "rw-07",
+   "fr": "EAU",
+   "syl": [
+    "EAU"
+   ],
+   "py": [
+    "ō"
+   ],
+   "pinyin": "ō",
+   "zh": "水"
+  },
+  {
+   "id": "rw-08",
+   "fr": "MARCHÉ",
+   "syl": [
+    "MAR",
+    "CHÉ"
+   ],
+   "py": [
+    "mā-**h**",
+    "shēi"
+   ],
+   "pinyin": "mā-**h**-shēi",
+   "zh": "市场"
+  },
+  {
+   "id": "rw-09",
+   "fr": "BANQUE",
+   "syl": [
+    "BAN",
+    "QUE"
+   ],
+   "py": [
+    "**b**āng",
+    "gu"
+   ],
+   "pinyin": "**b**āng-gu",
+   "zh": "银行"
+  },
+  {
+   "id": "rw-10",
+   "fr": "HÔPITAL",
+   "syl": [
+    "HÔ",
+    "PI",
+    "TAL"
+   ],
+   "py": [
+    "ō",
+    "bī",
+    "dā-lu"
+   ],
+   "pinyin": "ō-bī-dā-lu",
+   "zh": "医院"
+  },
+  {
+   "id": "rw-11",
+   "fr": "POLICE",
+   "syl": [
+    "PO",
+    "LICE"
+   ],
+   "py": [
+    "bō",
+    "lī-su"
+   ],
+   "pinyin": "bō-lī-su",
+   "zh": "警察"
+  },
+  {
+   "id": "rw-12",
+   "fr": "TOILETTES",
+   "syl": [
+    "TOI",
+    "LET",
+    "TES"
+   ],
+   "py": [
+    "duā",
+    "lāi",
+    "de"
+   ],
+   "pinyin": "duā-lāi-de",
+   "zh": "厕所"
+  },
+  {
+   "id": "rw-13",
+   "fr": "FERMÉ",
+   "syl": [
+    "FER",
+    "MÉ"
+   ],
+   "py": [
+    "fāi-**h**",
+    "mēi"
+   ],
+   "pinyin": "fāi-**h**-mēi",
+   "zh": "已关门"
+  },
+  {
+   "id": "rw-14",
+   "fr": "OUVERT",
+   "syl": [
+    "OU",
+    "VERT"
+   ],
+   "py": [
+    "ū",
+    "**f**āi-**h**"
+   ],
+   "pinyin": "ū-**f**āi-**h**",
+   "zh": "营业中"
+  },
+  {
+   "id": "rw-15",
+   "fr": "POUSSER",
+   "syl": [
+    "POUS",
+    "SER"
+   ],
+   "py": [
+    "bū",
+    "sēi"
+   ],
+   "pinyin": "bū-sēi",
+   "zh": "推"
+  },
+  {
+   "id": "rw-16",
+   "fr": "TIRER",
+   "syl": [
+    "TI",
+    "RER"
+   ],
+   "py": [
+    "dī",
+    "**h**ēi"
+   ],
+   "pinyin": "dī-**h**ēi",
+   "zh": "拉"
+  },
+  {
+   "id": "rw-17",
+   "fr": "GARE",
+   "syl": [
+    "GARE"
+   ],
+   "py": [
+    "**g**ā-**h**"
+   ],
+   "pinyin": "**g**ā-**h**",
+   "zh": "车站"
+  },
+  {
+   "id": "rw-18",
+   "fr": "HÔTEL",
+   "syl": [
+    "HÔ",
+    "TEL"
+   ],
+   "py": [
+    "ō",
+    "dāi-lu"
+   ],
+   "pinyin": "ō-dāi-lu",
+   "zh": "酒店"
+  },
+  {
+   "id": "rw-19",
+   "fr": "INTERDIT",
+   "syl": [
+    "IN",
+    "TER",
+    "DIT"
+   ],
+   "py": [
+    "ēng",
+    "dāi-**h**",
+    "**d**ī"
+   ],
+   "pinyin": "ēng-dāi-**h**-**d**ī",
+   "zh": "禁止"
+  },
+  {
+   "id": "rw-20",
+   "fr": "CAISSE",
+   "syl": [
+    "CAISSE"
+   ],
+   "py": [
+    "gāi-su"
+   ],
+   "pinyin": "gāi-su",
+   "zh": "收银台"
+  }
+ ],
+ "texts": [
+  {
+   "id": "rt-1",
+   "fr": "Pharmacie de garde",
+   "zh": "值班药店",
+   "tokens": [
+    {
+     "w": "Pharmacie",
+     "p": "fā-**h**-mā-sī",
+     "zh": "药店"
+    },
+    {
+     "w": "de",
+     "p": "de",
+     "zh": "的"
+    },
+    {
+     "w": "garde",
+     "p": "**g**ā-**h**-**d**",
+     "zh": "值班"
+    }
+   ]
+  },
+  {
+   "id": "rt-2",
+   "fr": "Sortie de secours",
+   "zh": "紧急出口",
+   "tokens": [
+    {
+     "w": "Sortie",
+     "p": "sō-**h**-dī",
+     "zh": "出口"
+    },
+    {
+     "w": "de",
+     "p": "de",
+     "zh": "的"
+    },
+    {
+     "w": "secours",
+     "p": "se-gū-**h**",
+     "zh": "救援"
+    }
+   ]
+  },
+  {
+   "id": "rt-3",
+   "fr": "Attention ! Sol glissant",
+   "zh": "小心！地面湿滑",
+   "tokens": [
+    {
+     "w": "Attention",
+     "p": "ā-dāng-syōng",
+     "zh": "注意"
+    },
+    {
+     "w": "Sol",
+     "p": "sō-lu",
+     "zh": "地面"
+    },
+    {
+     "w": "glissant",
+     "p": "**g**u-lī-sāng",
+     "zh": "湿滑"
+    }
+   ]
+  },
+  {
+   "id": "rt-4",
+   "fr": "Prix : cinq mille francs",
+   "zh": "价格：五千法郎",
+   "tokens": [
+    {
+     "w": "Prix",
+     "p": "bu-**h**ī",
+     "zh": "价格"
+    },
+    {
+     "w": "cinq",
+     "p": "sēng",
+     "zh": "五"
+    },
+    {
+     "w": "mille",
+     "p": "mī-lu",
+     "zh": "千"
+    },
+    {
+     "w": "francs",
+     "p": "**f**u-**h**āng",
+     "zh": "法郎"
+    }
+   ]
+  },
+  {
+   "id": "rt-5",
+   "fr": "Paiement en espèces ou par carte",
+   "zh": "现金或刷卡支付",
+   "tokens": [
+    {
+     "w": "Paiement",
+     "p": "bāi-māng",
+     "zh": "付款"
+    },
+    {
+     "w": "en",
+     "p": "āng",
+     "zh": "用"
+    },
+    {
+     "w": "espèces",
+     "p": "āi-sbāi-su",
+     "zh": "现金"
+    },
+    {
+     "w": "ou",
+     "p": "ū",
+     "zh": "或"
+    },
+    {
+     "w": "par",
+     "p": "bā-**h**",
+     "zh": "通过"
+    },
+    {
+     "w": "carte",
+     "p": "gā-**h**-de",
+     "zh": "卡"
+    }
+   ]
+  },
+  {
+   "id": "rt-6",
+   "fr": "Je suis en retard",
+   "zh": "我迟到了",
+   "tokens": [
+    {
+     "w": "Je",
+     "p": "re",
+     "zh": "我"
+    },
+    {
+     "w": "suis",
+     "p": "**s**uī",
+     "zh": "是"
+    },
+    {
+     "w": "en",
+     "p": "āng",
+     "zh": "在"
+    },
+    {
+     "w": "retard",
+     "p": "**h**e-dā-**h**",
+     "zh": "迟到"
+    }
+   ]
+  },
+  {
+   "id": "rt-7",
+   "fr": "Je suis en route",
+   "zh": "我在路上",
+   "tokens": [
+    {
+     "w": "Je",
+     "p": "re",
+     "zh": "我"
+    },
+    {
+     "w": "suis",
+     "p": "**s**uī",
+     "zh": "是"
+    },
+    {
+     "w": "en",
+     "p": "āng",
+     "zh": "在"
+    },
+    {
+     "w": "route",
+     "p": "**h**ū-de",
+     "zh": "路"
+    }
+   ]
+  }
+ ]
+}

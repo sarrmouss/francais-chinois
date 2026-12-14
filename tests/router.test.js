@@ -7,6 +7,8 @@ test("parseRoute", () => {
   assert.deepEqual(parseRoute("#/"), { name: "home" });
   assert.deepEqual(parseRoute("#/lesson/l03"), { name: "lesson", id: "l03" });
   assert.deepEqual(parseRoute("#/review"), { name: "review" });
+  assert.deepEqual(parseRoute("#/read"), { name: "read", id: "r01" });
+  assert.deepEqual(parseRoute("#/read/r03"), { name: "read", id: "r03" });
   assert.deepEqual(parseRoute("#/unlock"), { name: "unlock" });
   assert.deepEqual(parseRoute("#/nimporte/quoi"), { name: "home" });
 });
