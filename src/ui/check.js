@@ -8,7 +8,10 @@ const load = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; }
 const save = (m) => { try { localStorage.setItem(KEY, JSON.stringify(m)); } catch { /* stockage indisponible */ } };
 
 export function checkItems(reading) {
+  const abc = "abcdefghijklmnopqrstuvwxyz".split("");
+  const names = [...Array(9)].map((_, i) => `p01-${i + 1}`).concat([...Array(9)].map((_, i) => `p02-${i + 1}`), [...Array(8)].map((_, i) => `p03-${i + 1}`));
   return [
+    { title: "Alphabet — nom des lettres", rows: names.map((id, i) => ({ id, label: abc[i].toUpperCase() })) },
     { title: "Lettres — mot d'exemple", rows: reading.letters.map((l) => ({ id: l.id, label: `${l.letter.toUpperCase()} — ${l.fr}` })) },
     { title: "Tableau des syllabes", rows: reading.grid.cells.map((c) => ({ id: c.id, label: c.fr })) },
     { title: "20 mots", rows: reading.words.map((w) => ({ id: w.id, label: w.fr })) },
