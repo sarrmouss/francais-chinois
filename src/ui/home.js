@@ -80,6 +80,7 @@ export function render(root, ctx) {
           h("span", { class: "badge" }, open ? "" : "🔒"));
       })), ...(s.id === "sons" ? [readSection()] : [])]),
     dl, dlMsg,
+    h("a", { class: "btn small", href: "#/check" }, "🔊 Contrôle des sons"),
     h("footer", { class: "ver", id: "ver" }, t("version", { v: "…" })),
     progress.unlocked || ALL_FREE ? null : h("a", { class: "btn block", href: "#/unlock" }, t("unlock_link")),
     h("nav", { class: "tabbar" },

@@ -7,6 +7,7 @@ export function parseRoute(hash) {
   const m = String(hash ?? "").replace(/^#\/?/, "").split("/");
   if (m[0] === "lesson" && m[1]) return { name: "lesson", id: m[1] };
   if (m[0] === "read") return { name: "read", id: m[1] || "r01" };
+  if (m[0] === "check") return { name: "check" };
   if (m[0] === "review") return { name: "review" };
   if (m[0] === "unlock") return { name: "unlock" };
   return { name: "home" };
@@ -23,6 +24,7 @@ export async function start() {
   const { render: review } = await import("./ui/review.js");
   const { render: unlock } = await import("./ui/unlock.js");
   const { render: read } = await import("./ui/read.js");
+  const { render: check } = await import("./ui/check.js");
   const root = document.getElementById("app");
   let content;
   try {
@@ -33,7 +35,7 @@ export async function start() {
     return;
   }
   const progress = loadProgress();
-  const screens = { home, lesson, review, unlock, read };
+  const screens = { home, lesson, review, unlock, read, check };
   const ctx = {
     content, progress,
     save: () => saveProgress(progress),
